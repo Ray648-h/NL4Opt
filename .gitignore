@@ -11,3 +11,10 @@ bert/
 
 # Training checkpoints (large)
 output/
+
+# Subtask 1 model artifacts and experiment outputs
+task1/baseline/trained_model/
+task1/baseline/lightning_logs/
+task1/**/*.ckpt
+task1/**/*.pt
+task1/**/*.pth

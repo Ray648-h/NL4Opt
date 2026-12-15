@@ -1,4 +1,17 @@
-# NL4Opt Subtask 2 — BART + Copy 基线迁移到 Transformers 5.x
+# NL4Opt Reproduction — Subtask 1 NER + Subtask 2 Generation
+
+本分支在原有 Subtask 2 复现基础上，以独立目录引入 Subtask 1 NER baseline，作为后续
+Task 1 → Task 2 端到端接入的稳定起点。两个任务依赖版本差异较大，当前保持独立环境，
+不应安装到同一个 Python 环境中。
+
+- `task1/`：XLM-R + Linear + CRF，来自官方
+  [`nl4opt-subtask1-baseline`](https://github.com/nl4opt/nl4opt-subtask1-baseline)，固定于
+  commit `c9f212c2008dd05517af1cdc76eac37e27a872db`。
+- 仓库根目录：BART + Copy Subtask 2，Transformers 5.x 迁移版。
+
+Task 1 的复现、环境与未来接口约定见 [`task1/INTEGRATION.md`](task1/INTEGRATION.md)。
+
+## Subtask 2 — BART + Copy 基线迁移到 Transformers 5.x
 
 本仓库将 NeurIPS 2022「NL4Opt」竞赛 Subtask 2 的官方基线（BART + Copy Mechanism 的
 text-to-text 生成模型）从旧版 transformers（4.x）迁移到 **transformers 5.20.2**，并在
@@ -68,6 +81,7 @@ pip install torch transformers rouge beautifulsoup4 lxml word2number jsonlines
 ```
 .
 ├── configs/baseline.json   # 官方训练配方
+├── task1/                  # 独立的 XLM-R + Linear + CRF NER baseline
 ├── generation_bart.py      # BART + copy 机制（已迁移）
 ├── model.py                # 训练 / 解码封装（已迁移）
 ├── parsers.py              # XML 输出解析（已修复崩溃）
