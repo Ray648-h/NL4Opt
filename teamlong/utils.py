@@ -12,6 +12,11 @@ from constants import *
 def format_typed_mention(template):
     t = template["type"]
     mentions = []
+    if t == "vardecl":
+        # V1 extension: variable-domain declaration (integer / binary / continuous).
+        mentions.append([START_OF_VAR, " " + template["var"].strip(" ") + " ", END_OF_VAR])
+        mentions.append([START_OF_VAR_TYPE, " " + template["var_type"].strip(" ") + " ", END_OF_VAR_TYPE])
+        return mentions
     if t == "objective" or t == "objvar":
         if "direction" in template and template["direction"] is not None:
             mentions.append([START_OF_OBJ_DIR, " " + template["direction"].strip(" ") +" ", END_OF_OBJ_DIR])

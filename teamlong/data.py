@@ -54,7 +54,9 @@ class LPMappingDataset(Dataset):
     def create_decoder_input_chunks(self, example, tokenizer):
 
         obj_declaration = [example['obj_declaration']] if example['obj_declaration'] else []
-        templates = obj_declaration + example['const_declarations']
+        # V1 extension: optional variable-domain declarations (integer / binary).
+        var_declarations = example.get('var_declarations', [])
+        templates = obj_declaration + example['const_declarations'] + var_declarations
 
         # Bart uses the eos_token_id as the starting token for decoder_input_ids generation.
         # If past_key_values is used, optionally only the last decoder_input_ids have to be input (see past_key_values)

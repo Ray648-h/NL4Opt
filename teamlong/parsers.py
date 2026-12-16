@@ -1,7 +1,7 @@
 import difflib
 import xml.etree.ElementTree as ET
 import numpy as np
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from collections import OrderedDict
 import re
 import parsing_utils.constants as const
@@ -57,6 +57,8 @@ class ProblemFormulation:
     constraints: List[ConstraintDeclaration]
     # order mapping mapping each entity to its index
     entities: Dict[str, int]
+    # variable domain: name -> "integer" | "binary" | "continuous" (empty = continuous)
+    var_types: Dict[str, str] = field(default_factory=dict)
 
 
 @dataclass
@@ -176,6 +178,10 @@ class Parser:
     def parse_text(self, x: str) -> str:
         return x.strip()
 
+    # normalize a variable-domain token like "[INTEGER]" -> "integer"
+    def parse_var_type(self, x: str) -> str:
+        return re.sub(r"[\[\]]", "", (x or "").strip()).lower()
+
     # for fuzzy searching the order mapping
     # will only strip if order mapping is empty
     def parse_entity(self, x: str, order_mapping: dict) -> str:
@@ -228,17 +234,18 @@ class ModelOutputXMLParser(Parser):
     def parse(self, data: str, order_mapping=None) -> ProblemFormulation:
         try:
             root = self.xmltree(data)
-            # use iter instead of find_all in case of weird nesting
-            declarations = root.iter('DECLARATION')
+            # materialize: the variable-domain pass below re-scans the same nodes
+            declarations = list(root.iter('DECLARATION'))
             # assuming one objective
             objective = None
             constraints = []
+            var_types = {}
             # find objective first
             for declaration in declarations:
                 if declaration.find('OBJ_DIR') is not None:
                     objective = self.parse_objective(declaration, order_mapping)
                     break
-            # then do the constraints
+            # then do the constraints and any variable-domain declarations
             for declaration in declarations:
                 if declaration.find('CONST_DIR') is not None:
                     try:
@@ -246,7 +253,13 @@ class ModelOutputXMLParser(Parser):
                     except ValueError as e:
                         if self.print_errors:
                             logging.warning(f'Could not parse constraint, skipping: {e}')
-            return ProblemFormulation(objective, constraints, entities=objective.entities)
+                elif declaration.find('VAR_TYPE') is not None:
+                    var_node = declaration.find('VAR')
+                    type_node = declaration.find('VAR_TYPE')
+                    if var_node is not None and type_node is not None:
+                        name = self.parse_entity(var_node.text, objective.entities)
+                        var_types[name] = self.parse_var_type(type_node.text)
+            return ProblemFormulation(objective, constraints, entities=objective.entities, var_types=var_types)
         except Exception as e:
             if self.print_errors:
                 logging.warning(
@@ -347,7 +360,8 @@ class JSONFormulationParser(Parser):
             constraints = []
             for constraint in data['const_declarations']:
                 constraints.append(self.parse_constraint(constraint, objective.entities, order_mapping))
-            return ProblemFormulation(objective, constraints, order_mapping)
+            return ProblemFormulation(objective, constraints, order_mapping,
+                                      var_types=data.get('var_types', {}))
         except:
             logging.warning(
                 f'Could not parse example {key}: {data}.\nProceeding with empty ProblemFormulation.')

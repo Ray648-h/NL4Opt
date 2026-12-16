@@ -11,3 +11,6 @@ bert/
 
 # Training checkpoints (large)
 output/
+
+# MIPLIB-NL dataset clone (large, nested repo; re-download via industrial/download.py)
+industrial/miplib_nl/

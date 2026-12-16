@@ -1,0 +1,4363 @@
+[
+  {
+    "name": "30n20b8",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 6,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 302,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "50v-10",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 3311.18,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "ab51-40-100",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "10887846283.417498",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "ab67-40-100",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "11552655490.987167",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "ab69-40-100",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "11558979156.970055",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "ab71-20-100",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "10887769664.974140",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "ab72-40-100",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "11608837352.473440",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "acc-tight2",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "0.0",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "acc-tight4",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "0.0",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "acc-tight5",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "0.0",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "air03",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 340160,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "air04",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 56137,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "air05",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 26374,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "app1-1",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 3,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "assign1-5-8",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 211.0,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "b-ball",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 1.5,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "bab1",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "-218764.88525",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "bab2",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "-357544.3115",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "bab5",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "-106411.8401",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "bab6",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "-284248.2307",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "beasleyC1",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "85",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "beasleyC2",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "144",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "beasleyC3",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 753.975,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "bienst1",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "46.75",
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "bienst2",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "54.6",
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "bnatt400",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 1,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "bnatt500",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "infeasible",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "bppc4-08",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 53,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "bppc6-02",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "116",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "bppc6-06",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "208",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "bppc8-02",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "507",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "bppc8-09",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "472",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "chromaticindex1024-7",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 4,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "chromaticindex128-5",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 4,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "chromaticindex256-8",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 4,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "chromaticindex32-8",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 4,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "chromaticindex512-7",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 4,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "comp07-2idx",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 6,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "comp08-2idx",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "37",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "comp12-2idx",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 277,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "comp21-2idx",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 74,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "cost266-UUE",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 25148940.56,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "csched007",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 6,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "351",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "csched008",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 6,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "173",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "csched010",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 6,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "408",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "cvs08r139-94",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 116,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "cvs16r106-72",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 81,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "cvs16r128-89",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 97,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "cvs16r70-62",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 42,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "cvs16r89-60",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 65,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "decomp1",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 6,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 120,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "decomp2",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 6,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 160,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "drayage-100-12",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": false,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "94941.5891075",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "drayage-100-23",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "103333.87407",
+    "expressible": false,
+    "reasons": [
+      "indexed_sets",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "drayage-25-23",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": false,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "101282.647018",
+    "expressible": false,
+    "reasons": [
+      "indexed_sets",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "drayage-25-27",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": false,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "102183.505325",
+    "expressible": false,
+    "reasons": [
+      "indexed_sets",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "drayage-25-32",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": false,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "91395.84915",
+    "expressible": false,
+    "reasons": [
+      "indexed_sets",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "eil33-2",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 934.007916,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "eilA101-2",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 880.920108,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "eilC76-2",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 762.514782,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "ej",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": false,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 25508,
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "enlight11",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 2,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "infeasible",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "enlight4",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 2,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "infeasible",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "enlight8",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 2,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "27",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "enlight9",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 2,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "infeasible",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "enlight_hard",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 2,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "37",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "ex10",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 100,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "ex1010-pi",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": 233,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "ex9",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 81,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "exp-1-500-5-5",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 4,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 65887,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "f2gap201600",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 76453,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "f2gap401600",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 82307,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "f2gap40400",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 20772,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "f2gap801600",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 86679,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "fast0507",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": 174,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "flugpl",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 1201500.0,
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "flugplinf",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 5,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "impossible",
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "g200x740",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 44316,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "gen-ip002",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": -4783.733392,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "gen-ip016",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 9476.155197,
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "gen-ip021",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 2,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": 2361.45419519,
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "gen-ip036",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 4606.67961,
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "gen-ip054",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 6840.96564179,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "glass-sc",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": 23,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "gmu-35-40",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 2406733.3688,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "gmu-35-50",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 2607958.33,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "gr4x6",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "202.35",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "graph20-20-1rand",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 5,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 9,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "graph20-80-1rand",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 5,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 6,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "graph40-20-1rand",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 5,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 15,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "graph40-40-1rand",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 5,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 9,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "graph40-80-1rand",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 5,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 7,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "graphdraw-gemcutter",
+    "has_model_md": true,
+    "n_vars": 9,
+    "n_constraints": 7,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "7118.5",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "graphdraw-grafo2",
+    "has_model_md": true,
+    "n_vars": 6,
+    "n_constraints": 6,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "68613.49999999868",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "graphdraw-mainerd",
+    "has_model_md": true,
+    "n_vars": 6,
+    "n_constraints": 6,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "38841.9999999991",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "graphdraw-opmanager",
+    "has_model_md": true,
+    "n_vars": 6,
+    "n_constraints": 6,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "99445.5",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "gsvm2rl11",
+    "has_model_md": true,
+    "n_vars": 7,
+    "n_constraints": 4,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 18121.63800478,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "gsvm2rl12",
+    "has_model_md": true,
+    "n_vars": 7,
+    "n_constraints": 4,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 21.90385635871968,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "gsvm2rl3",
+    "has_model_md": true,
+    "n_vars": 5,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 0.336527533962,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "gsvm2rl5",
+    "has_model_md": true,
+    "n_vars": 5,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 5.423050969398,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "gsvm2rl9",
+    "has_model_md": true,
+    "n_vars": 7,
+    "n_constraints": 4,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 7438.181021170049,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "gt2",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": 21166,
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "h50x2450",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 5,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 32906.880834,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "h80x6320d",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 5,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 6382.099048246,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "iis-glass-cov",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 21,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "iis-hc-cov",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 17,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "irp",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 12159.49283539698,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "k16x240b",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 11393,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "leo1",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 404227536.16,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "leo2",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 404077441.12,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "mad",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 5,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 0.0268,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "markshare1",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "1",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "markshare_4_0",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 1.0,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "markshare_5_0",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "5334",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "mas74",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "11801.18572",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "mas76",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "40005.05398999999",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "mc7",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 3417,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "mc8",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 1566,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "mik-250-20-75-1",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 5,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 49716,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "mik-250-20-75-2",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 5,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 50768,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "mik-250-20-75-3",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 5,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 52242,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "mik-250-20-75-4",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 5,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 52301,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "mik-250-20-75-5",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 5,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 51532,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "neos-1425699",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 6,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 3179698977,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "neos-1430701",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 77,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-2624317-amur",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "3.5223968",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-2626858-aoos",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "infeasible",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-2652786-brda",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "4.7925",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-2656603-coxs",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "infeasible",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-2657525-crna",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "1.810748",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-3046601-motu",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 1459,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-3046615-murg",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 1600,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-3072252-nete",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 11807698,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-3118745-obra",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 255,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "neos-3610040-iskar",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 37,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-3610051-istra",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 49.0,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-3610173-itata",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 148,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-3611447-jijia",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 106,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-3611689-kaihu",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 119,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-3754480-nidda",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 12941.73838,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-4333596-skien",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": -14610731.01,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-5140963-mincio",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 14393,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "neos-5192052-neckar",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 6,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": -11670000,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "neos-631517",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 11490666.665,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "neos-911970",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 54.76,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "neos17",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 0.0,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "noswot",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 5,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 41.0,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "nw04",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 2,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 16862.0,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "opm2-z10-s4",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 33269,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "opm2-z12-s8",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 58540,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "opm2-z8-s0",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 15775,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "p0201",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 7615,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "p200x1188c",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 15078,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "p2m2p1m1p0n100",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "80431",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "p500x2988",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 71836,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "p500x2988c",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 15215,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "p500x2988d",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 6,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "pg",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 8674.342607117023,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "pigeon-08",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "7000",
+    "expressible": false,
+    "reasons": [
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "pigeon-10",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "9000",
+    "expressible": false,
+    "reasons": [
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "pigeon-13",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "12000",
+    "expressible": false,
+    "reasons": [
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "pigeon-16",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "15000",
+    "expressible": false,
+    "reasons": [
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "pigeon-20",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "19000",
+    "expressible": false,
+    "reasons": [
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "pk1",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 11.0,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "prod1",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 56,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "prod2",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 62,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "proteindesign121hz512p9",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 1473,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "proteindesign121pgb11p9",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 1209,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "proteindesign122trx11p8",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 1747,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "r50x360",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 1653,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "radiationm18-12-05",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "17574",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "radiationm40-10-02",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "155393",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "rail507",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": 174,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "ramos3",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 186,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "ran12x21",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 3664,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "ran13x13",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 3252,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "rmatr100-p10",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 423,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "rmatr100-p5",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 976,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "rmatr200-p10",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 2017,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "rmatr200-p20",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 837,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "rmatr200-p5",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 4,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 4521,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "sct2",
+    "has_model_md": true,
+    "n_vars": 11,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "-230.9891623",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "sct31",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "-29.31709163566364",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "sct32",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "-17.8875590846509",
+    "expressible": false,
+    "reasons": [
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "seymour1",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": 410.76370139,
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "shiftreg1-4",
+    "has_model_md": true,
+    "n_vars": 8,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "132.66969396",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "shiftreg2-7",
+    "has_model_md": true,
+    "n_vars": 8,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "230.326187744737",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "shiftreg5-1",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "520.2562364680399",
+    "expressible": false,
+    "reasons": [
+      "model_md_is_reference_stub"
+    ]
+  },
+  {
+    "name": "sing326",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": false,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "7753674.85376",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "sing44",
+    "has_model_md": true,
+    "n_vars": 4,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": false,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "8128831.1772",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "sorrell3",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 16,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "sorrell4",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 24,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "sorrell7",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 1,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "maximize",
+    "optimal_value": 198,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "sp150x300d",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 69,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "square23",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "13.0",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "square31",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "15.0",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "square37",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "15.0",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "square41",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "15.0",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "square47",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "16.0",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "stein15inf",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "infeasible",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "stein45inf",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "infeasible",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "stein9inf",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "infeasible",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "supportcase21i",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 20,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "supportcase26",
+    "has_model_md": true,
+    "n_vars": 5,
+    "n_constraints": 3,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 1745.123813,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "supportcase33",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 345,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "swath1",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "379.07129575",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "swath2",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "385.1996929499999",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "swath3",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": "397.76134365",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "tanglegram4",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "10696",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "tanglegram6",
+    "has_model_md": true,
+    "n_vars": 2,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "1224",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "thor50dday",
+    "has_model_md": true,
+    "n_vars": 6,
+    "n_constraints": 3,
+    "has_integer": false,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 40417,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  },
+  {
+    "name": "timtab1",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": false,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": 764772.0,
+    "expressible": false,
+    "reasons": [
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "traininstance2",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "71820",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "traininstance6",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": "28290",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "uccase10",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "39133.58410997513",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "uccase12",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "11507.4050616",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "uccase7",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "26836.21634",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "uccase8",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "11167.74532",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "uccase9",
+    "has_model_md": false,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": false,
+    "has_binary": false,
+    "has_indexed_sets": false,
+    "has_summation": false,
+    "has_equality": false,
+    "objective_direction": null,
+    "optimal_value": "10993.131409",
+    "expressible": false,
+    "reasons": [
+      "no_model_md"
+    ]
+  },
+  {
+    "name": "v150d30-2hopcds",
+    "has_model_md": true,
+    "n_vars": 1,
+    "n_constraints": 1,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": false,
+    "objective_direction": "minimize",
+    "optimal_value": 41,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations"
+    ]
+  },
+  {
+    "name": "vpphard",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "5",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "vpphard2",
+    "has_model_md": true,
+    "n_vars": 0,
+    "n_constraints": 0,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "minimize",
+    "optimal_value": "81",
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints",
+      "no_detected_decision_variables"
+    ]
+  },
+  {
+    "name": "wachplan",
+    "has_model_md": true,
+    "n_vars": 3,
+    "n_constraints": 6,
+    "has_integer": true,
+    "has_binary": true,
+    "has_indexed_sets": true,
+    "has_summation": true,
+    "has_equality": true,
+    "objective_direction": "maximize",
+    "optimal_value": 8,
+    "expressible": false,
+    "reasons": [
+      "binary_variables",
+      "integer_variables",
+      "indexed_sets",
+      "summations",
+      "equality_constraints"
+    ]
+  }
+]
