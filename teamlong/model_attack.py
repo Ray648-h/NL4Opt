@@ -98,7 +98,7 @@ class TextMappingModel_attack(nn.Module):
 
                          )
 
-    def generate(self, batch, num_beams, decoding_length, tokenizer, decoder_token_masks=None):
+    def generate(self, batch, num_beams, decoding_length, tokenizer, decoder_token_masks=None, logits_processor=None):
         '''
         Migrated from the removed internal `greedy_search`/`beam_search` methods (and the
         removed `BeamSearchScorer` class) to the public `model.generate()` API
@@ -112,9 +112,10 @@ class TextMappingModel_attack(nn.Module):
 
         # list of bad words to prevent the model from predicting these outputs
         bad_words = [[tokenizer.sep_token_id], [tokenizer.pad_token_id]]
-        logits_processor = LogitsProcessorList(
-            [NoBadWordsLogitsProcessor(bad_words_ids=bad_words, eos_token_id=tokenizer.eos_token_id)]
-        )
+        processors = [NoBadWordsLogitsProcessor(bad_words_ids=bad_words, eos_token_id=tokenizer.eos_token_id)]
+        if logits_processor is not None:
+            processors.extend(logits_processor)
+        logits_processor = LogitsProcessorList(processors)
 
         # the copy mechanism needs the encoder input ids on every decoder step. `generate()`
         # expands the batch by `num_beams`, so expand the cached ids to match.
@@ -126,12 +127,18 @@ class TextMappingModel_attack(nn.Module):
             max_length=decoding_length,
             num_beams=num_beams,
             num_return_sequences=1,
+            # bart-base's default no_repeat_ngram_size=3 bans repeated subword 3-grams,
+            # which breaks the multi-token tags (<OBJ_NAME>/</OBJ_NAME>/<PARAM>/</PARAM>)
+            # that share most of their subword tokens with each other. Disable it so the
+            # grammar-constrained decoder can emit the closer tags (and to match the
+            # original teamlong decode behaviour).
+            no_repeat_ngram_size=0,
             logits_processor=logits_processor,
         )
 
         return decoded_ids
 
-    def predict(self, batch, tokenizer, epoch=None):
+    def predict(self, batch, tokenizer, epoch=None, num_beams=1, logits_processor=None):
         self.eval()
 
         with torch.no_grad():
@@ -156,8 +163,8 @@ class TextMappingModel_attack(nn.Module):
             decoder_token_masks[:, tokenizer.bos_token_id] = 1
 
 
-            decoded_ids = self.generate(batch, num_beams=1, decoding_length=decoding_length, tokenizer=tokenizer,
-                                            decoder_token_masks=decoder_token_masks)
+            decoded_ids = self.generate(batch, num_beams=num_beams, decoding_length=decoding_length, tokenizer=tokenizer,
+                                            decoder_token_masks=decoder_token_masks, logits_processor=logits_processor)
 
             res = {
                 'decoded_ids': decoded_ids

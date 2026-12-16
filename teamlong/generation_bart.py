@@ -94,7 +94,17 @@ class CopyConditionalGeneration(BartForConditionalGeneration):
         p_gen = torch.sigmoid(p_gen)
 
         lm_logits = F.softmax(lm_logits, dim=-1) * p_gen + copy_logits * (
-                    1 - p_gen)  # (batch_size, decoding_seq_length, emb_dim)
+                    1 - p_gen)  # (batch_size, decoding_seq_length, emb_dim) -- this is a
+                                # PROBABILITY distribution (a p_gen mixture of the generative
+                                # softmax and the copy distribution), not raw logits.
+
+        # Decode path (labels is None): transformers' beam search computes
+        # log_softmax(logits), which would double-softmax these probabilities and corrupt
+        # the beam scores. Feed it log-probabilities instead, so log_softmax(log P) ~= log P.
+        # Greedy decoding is unaffected (log is monotonic), and the training/eval loss below
+        # keeps using the raw probabilities.
+        if labels is None:
+            lm_logits = torch.log(lm_logits + 1e-7)
 
         masked_lm_loss = None
         if labels is not None:

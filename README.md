@@ -14,7 +14,7 @@ GPU（CUDA）上完成训练与评测的复现。
 | 目录 | 方案 | 共享 dev accuracy |
 |---|---|---|
 | 根目录 | 官方基线（BART-base + copy + prompt） | 0.4598 |
-| [`teamlong/`](teamlong/) | 第 3 名 Team Long（官方报告 0.867） | —（代码迁移见 [teamlong/MIGRATION.md](teamlong/MIGRATION.md)） |
+| [`teamlong/`](teamlong/) | 第 3 名 Team Long（官方报告 0.867） | **0.8676**（greedy，修复后，见 [teamlong/MIGRATION.md](teamlong/MIGRATION.md)） |
 | [`uiuc-nlp/`](uiuc-nlp/) | 第 1 名 Team UIUC-NLP（BART-large + NER 高亮 + copy） | **0.8641**（见 [uiuc-nlp/README.reproduction.md](uiuc-nlp/README.reproduction.md)） |
 
 ## 任务
