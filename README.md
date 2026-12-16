@@ -1,38 +1,26 @@
-# NL4Opt Subtask 2 — BART + Copy 基线迁移到 Transformers 5.x
+# NL4Opt Subtask 2 — BART + Copy 复现与工业数据集扩展
 
-本仓库将 NeurIPS 2022「NL4Opt」竞赛 Subtask 2 的官方基线（BART + Copy Mechanism 的
-text-to-text 生成模型）从旧版 transformers（4.x）迁移到 **transformers 5.20.2**，并在
-GPU（CUDA）上完成训练与评测的复现。
+本仓库复现 NeurIPS 2022「NL4Opt」竞赛 Subtask 2 的三种方案（官方基线、第 3 名
+Team Long、第 1 名 UIUC-NLP），并附带一个**工业 MILP（MIPLIB-NL）初步探索**：把
+工业实例与 Task 2 声明格式做兼容性筛选，并实验「让模型输出整数/二元变量域」。
+代码基于 transformers 5.20.2 + PyTorch 2.x（CUDA）。
 
 > 原始基线：[nl4opt/nl4opt-subtask2-baseline](https://github.com/nl4opt/nl4opt-subtask2-baseline)
 > （原始说明保留在 [README.baseline.md](README.baseline.md)）
 
 ## 仓库内容
 
-本仓库包含 Subtask 2 三种方案的复现，均在 transformers 5.20.2 下跑通：
-
-| 目录 | 方案 | 共享 dev accuracy |
+| 目录 | 内容 | 共享 dev accuracy |
 |---|---|---|
 | 根目录 | 官方基线（BART-base + copy + prompt） | 0.4598 |
-| [`teamlong/`](teamlong/) | 第 3 名 Team Long（官方报告 0.867） | **0.8676**（greedy，修复后，见 [teamlong/MIGRATION.md](teamlong/MIGRATION.md)） |
-| [`uiuc-nlp/`](uiuc-nlp/) | 第 1 名 Team UIUC-NLP（BART-large + NER 高亮 + copy） | **0.8641**（见 [uiuc-nlp/README.reproduction.md](uiuc-nlp/README.reproduction.md)） |
+| [`teamlong/`](teamlong/) | 第 3 名 Team Long（官方报告 0.867） | **0.8676** |
+| [`uiuc-nlp/`](uiuc-nlp/) | 第 1 名 UIUC-NLP（BART-large + NER 高亮 + copy） | **0.8641** |
+| [`industrial/`](industrial/) | 工业 MILP 格式兼容筛选 + 变量域扩展（初步探索） | — |
 
 ## 任务
 
-给定线性规划（LP）题目的自然语言描述，生成其形式化建模（目标函数 + 约束的 XML 表示）。
-官方基线用 BART 编码器-解码器 + copy 机制 + 声明级 prompt 逐条生成，评分口径为
-`scoring.overall_score = 1 - Σ(fp+fn)/Σd`（见 `scoring.py`，未改动）。
-
-## 迁移内容（4 个文件，+37 / −35 行）
-
-transformers 5.x 移除了一批旧 API，迁移改动如下：
-
-| 文件 | 改动 | 原因 |
-|---|---|---|
-| `train.py` | `AdamW` 改为 `from torch.optim import AdamW` | 5.x 不再从 `transformers` 导出 `AdamW` |
-| `model.py` | 解码改用公开 `model.generate()`，不再调用已删除的 `greedy_search` / `beam_search` / `BeamSearchScorer`；`num_beams` 不再硬编码为 1 | 5.x 删除了这些内部方法 |
-| `generation_bart.py` | 在 forward 内强制 `output_attentions = True` | 5.x 默认 SDPA attention 不支持 `output_attentions=True`，而 copy 机制依赖 cross-attention；加载时用 `attn_implementation="eager"` |
-| `parsers.py` | `LIMIT` 缺失时 `limit=''` 改为 `0.0`；`parse_number(None)` 增加保护 | 修复训练第 54 epoch 触发的 `TypeError` 崩溃 |
+给定线性规划（LP）题目的自然语言描述，生成其形式化建模（目标函数 + 约束的 XML
+表示）。评分口径为 `scoring.overall_score = 1 - Σ(fp+fn)/Σd`（`scoring.py` 未改动）。
 
 ## 环境
 
@@ -58,34 +46,48 @@ pip install torch transformers rouge beautifulsoup4 lxml word2number jsonlines
    python test.py --gpu 0 --checkpoint output/baseline/<run>/best-checkpoint.mdl --test-file data/dev.jsonl
    ```
 
+Team Long 与 UIUC-NLP 的复现细节分别见 [`teamlong/`](teamlong/) 与
+[`uiuc-nlp/README.reproduction.md`](uiuc-nlp/README.reproduction.md)。
+
 ## 结果
 
-在共享 dev 集（99 例）上复现的 per-declaration accuracy：
+在共享 dev 集（99 例）上的 per-declaration accuracy：
 
-| 设置 | dev accuracy |
+| 方案 | dev accuracy |
 |---|---|
-| 贪心解码（num_beams=1，官方配方） | **0.4598** |
+| 官方基线（贪心解码，num_beams=1） | 0.4598 |
+| Team Long（greedy） | 0.8676 |
+| UIUC-NLP（BART-large + NER 高亮） | 0.8641 |
 
-结论：
-- 官方报告的 `Acc = 0.60` 是在竞赛**隐藏测试集**上的结果（该集合未公开），与共享 dev 集
-  不可直接比较；本复现在共享 dev 集上为 0.4598。
-- 评分口径与官方完全一致：`scoring.py` / `test_utils.py` 未改动，`overall_score` 公式同上。
-- beam search 反而显著变差（num_beams=1→0.46、3→0.155、5→0.149、8→0.124）：copy 机制的
-  输出是**概率**而非 logits，beam 打分时再做 `log_softmax` 造成二次归一化，beam 排序失真。
+注：官方报告的 `Acc = 0.60` 是在竞赛**隐藏测试集**上的结果（该集合未公开），与
+共享 dev 集不可直接比较。
+
+## 工业数据集探索（industrial/）
+
+初步探索两个问题（详见 [industrial/README.md](industrial/README.md)）：
+
+1. **格式兼容**：223 个 MIPLIB-NL 工业 MILP 实例中，0 个能被 NL4Opt Task 2 声明格式
+   直接表达（二元/整数变量、集合索引、求和、等式约束等超出格式能力）。
+2. **变量域扩展**：为声明格式新增 `<VAR_TYPE>[INTEGER/BINARY/CONTINUOUS]</VAR_TYPE>`，
+   并实验「few-shot 微调让模型输出整性域」。结论是 2 样本 few-shot 下新 token 欠拟合，
+   未能可靠区分 `[INTEGER]` 与 `[BINARY]`（负结果，见
+   `industrial/results/v2_comparison_report.md`）。
 
 ## 目录结构
 
 ```
 .
 ├── configs/baseline.json   # 官方训练配方
-├── generation_bart.py      # BART + copy 机制（已迁移）
-├── model.py                # 训练 / 解码封装（已迁移）
-├── parsers.py              # XML 输出解析（已修复崩溃）
+├── generation_bart.py      # BART + copy 机制
+├── model.py                # 训练 / 解码封装
+├── parsers.py              # XML 输出解析
 ├── train.py / test.py      # 训练 / 评测入口
 ├── scoring.py              # 官方评分（未改动）
+├── teamlong/               # 第 3 名 Team Long 复现
+├── uiuc-nlp/               # 第 1 名 UIUC-NLP 复现
+├── industrial/             # 工业 MILP 格式兼容 + 变量域扩展探索
 ├── data/                   # 数据集（需自行下载）
-├── analysis/               # 迁移验证与错误分析脚本（见 analysis/README.md）
-└── train_*.log             # 200-epoch 训练日志
+└── analysis/               # 迁移验证与错误分析脚本
 ```
 
 ## 参考
