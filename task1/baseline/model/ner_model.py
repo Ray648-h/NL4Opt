@@ -1,14 +1,13 @@
 from typing import List, Any
 from itertools import compress
 
-import pytorch_lightning.core.lightning as pl
+import pytorch_lightning as pl
 
 import torch
 import torch.nn.functional as F
 import numpy as np
 
-from allennlp.modules import ConditionalRandomField
-from allennlp.modules.conditional_random_field import allowed_transitions
+from model.crf_compat import ConditionalRandomField, allowed_transitions
 from torch import nn
 from torch.utils.data import DataLoader
 from transformers import get_linear_schedule_with_warmup, AutoModel

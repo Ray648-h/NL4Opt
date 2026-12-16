@@ -1,9 +1,12 @@
 import unittest
 
+import torch
+
 from e2e.alignment import audit_alignment
 from e2e.bio import bio_tags_to_spans
 from e2e.task2_inputs import build_task2_records, predicted_order_mapping
 from e2e.trigger_audit import audit_dataset
+from task1.baseline.model.crf_compat import ConditionalRandomField, allowed_transitions
 
 
 DOCUMENT = "Make tables and dining chairs to maximize profit."
@@ -92,6 +95,27 @@ class TriggerAuditTests(unittest.TestCase):
         self.assertEqual(report["totals"]["usable_trigger_count"], 2)
         self.assertEqual(report["totals"]["declarations_dropped_by_zip"], 1)
         self.assertEqual(report["totals"]["missing_text_trigger_count"], 1)
+
+
+class CrfCompatibilityTests(unittest.TestCase):
+    def test_bio_constraints_loss_gradient_and_decode(self):
+        labels = {0: "O", 1: "B-X", 2: "I-X", 3: "B-Y", 4: "I-Y"}
+        crf = ConditionalRandomField(len(labels), allowed_transitions("BIO", labels))
+        emissions = torch.randn(2, 4, len(labels), requires_grad=True)
+        tags = torch.tensor([[1, 2, 0, 3], [0, 3, 4, 0]])
+        mask = torch.tensor([[1, 1, 1, 1], [1, 1, 1, 0]], dtype=torch.bool)
+        loss = -crf(emissions, tags, mask)
+        self.assertTrue(torch.isfinite(loss))
+        loss.backward()
+        self.assertIsNotNone(emissions.grad)
+        decoded = crf.viterbi_tags(emissions.detach(), mask)
+        for path, _ in decoded:
+            names = [labels[index] for index in path]
+            self.assertNotEqual(names[0][:1], "I")
+            for previous, current in zip(names, names[1:]):
+                if current.startswith("I-"):
+                    self.assertIn(previous[:1], {"B", "I"})
+                    self.assertEqual(previous[1:], current[1:])
 
 
 if __name__ == "__main__":

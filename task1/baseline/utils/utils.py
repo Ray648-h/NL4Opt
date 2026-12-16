@@ -1,8 +1,6 @@
 import argparse
 import os
 import time
-from tkinter import E
-
 import torch
 
 import pytorch_lightning as pl

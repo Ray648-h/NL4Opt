@@ -93,7 +93,12 @@ def main() -> None:
 
     checkpoint = Path(args.checkpoint).resolve()
     rows = _read_examples(args.generation_data)
-    model, resolved_checkpoint = load_model(str(checkpoint), tag_to_id=get_tagset("conll"), stage="predict")
+    from model.ner_model import NERBaseAnnotator
+    payload = torch.load(checkpoint, map_location="cpu", weights_only=True)
+    model = NERBaseAnnotator(**payload["hyper_parameters"], stage="predict", tag_to_id=get_tagset("conll"))
+    model.load_state_dict(payload["state_dict"], strict=True)
+    del payload
+    resolved_checkpoint = checkpoint
     model.to(args.device)
     model.eval()
 

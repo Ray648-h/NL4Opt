@@ -1,10 +1,8 @@
 from collections import defaultdict
 from typing import Set
-from overrides import overrides
-from allennlp.training.metrics.metric import Metric
 
 
-class SpanF1(Metric):
+class SpanF1:
     ''' This class is used to extract the F1 score and is required for the evaluation. Do not change this - we will use our own SpanF1 class for evaluation '''
     def __init__(self, non_entity_labels=['O']) -> None:
         self._num_gold_mentions = 0
@@ -13,7 +11,6 @@ class SpanF1(Metric):
         self._TP, self._FP, self._GT = defaultdict(int), defaultdict(int), defaultdict(int)
         self.non_entity_labels = set(non_entity_labels)
 
-    @overrides
     def __call__(self, batched_predicted_spans, batched_gold_spans, sentences=None):
         non_entity_labels = self.non_entity_labels        
 
@@ -39,7 +36,6 @@ class SpanF1(Metric):
                 else:
                     self._FP[val] += 1
                 
-    @overrides
     def get_metric(self, reset: bool = False) -> float:
         # Look @ Multiconer website for tutorial for eval -> get more information
         all_tags: Set[str] = set()
@@ -91,7 +87,6 @@ class SpanF1(Metric):
         f1_measure = 2. * ((precision * recall) / (precision + recall + 1e-13))
         return precision, recall, f1_measure
 
-    @overrides
     def reset(self):
         self._num_gold_mentions = 0
         self._num_recalled_mentions = 0
@@ -99,5 +94,3 @@ class SpanF1(Metric):
         self._TP.clear()
         self._FP.clear()
         self._GT.clear()
-
-        
