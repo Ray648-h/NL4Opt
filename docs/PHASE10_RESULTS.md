@@ -1,6 +1,28 @@
 # Phase 10 results
 
-Status: in progress; GPU-blocked before Task 1 smoke.
+## Cloud results, 2026-12-17
+
+XLM-R-large SHA-256 2dfa19f172412917cab174da04b46e2134811b723666965fd0aabd97caa6e23b.
+Seed 42, AdamW 1e-5, batch 16, dropout 0.1, 713 Train, 99 Dev.
+Early stop after 12 epochs of 25. Minimum validation loss 34.3912 at
+zero-based epoch 6. SpanF1 micro P/R/F1 0.87547/0.89410/0.88469.
+See metrics/version_0/metrics.csv for per-class scores. Ignore train span
+metrics because Lightning shares a metric accumulator reset at validation.
+
+Both runs used the same Phase 9D weight and greedy decoding. All raw outputs
+were scored under official Gold mapping after prediction. E0 349 prompts,
+261.02 s, 0.428205. E1 331 prompts, 253.56 s including grouped parsing,
+0.400000. Both matched 48/99 objectives and one complete problem.
+Constraint hits fell from 120 to 109 of 291. All ten declining problems
+lost prompts and had missing CONST_DIR spans. 89 scores unchanged.
+OBJ_DIR count stayed 99. PARAM, LIMIT and OBJ_NAME do not enter prompts.
+73 predicted variable counts differ from Gold, so the official score cannot
+measure standalone mapping quality. E1 had 123/331 strictly well-formed XML
+records and zero grouped parser exceptions. Parser tolerance can mask errors.
+The old E0 envelope filter rejected all problems and was excluded from scoring.
+First sample -640645082 matched both constraints and objective [50,30].
+
+## Historical pre-cloud status
 
 ## Completed
 

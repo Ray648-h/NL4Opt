@@ -94,7 +94,9 @@ def main() -> None:
     checkpoint = Path(args.checkpoint).resolve()
     rows = _read_examples(args.generation_data)
     from model.ner_model import NERBaseAnnotator
-    payload = torch.load(checkpoint, map_location="cpu", weights_only=True)
+    from pathlib import PosixPath
+    with torch.serialization.safe_globals([PosixPath]):
+        payload = torch.load(checkpoint, map_location="cpu", weights_only=True, mmap=True)
     model = NERBaseAnnotator(**payload["hyper_parameters"], stage="predict", tag_to_id=get_tagset("conll"))
     model.load_state_dict(payload["state_dict"], strict=True)
     del payload

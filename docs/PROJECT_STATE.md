@@ -1,6 +1,22 @@
 # NL4Opt project state
 
-Last verified: 2026-12-16.
+Updated 2026-12-17. Cloud run supersedes the cs68 preparation notes below.
+
+The nl4opt-cloud checkout at /home/easyai/nl4opt/NL4Opt used base 72513fa
+plus synced training files from local 5925170. The run.json commit alone
+identifies the base. The final predictor allows PosixPath during safe loading.
+RTX 4090, Python 3.10.12, torch 2.6.0+cu124 in two venvs. nl4opt-ner used
+Transformers 4.46.3, Lightning 1.9.5, TorchMetrics 0.11.4 and a local
+AllenNLP-compatible top-1 CRF. nl4opt-gen used Transformers 5.20.2.
+The legacy AllenNLP install has unresolved dependencies and is unused.
+
+Cloud best under experiments/phase10/ner_cloud/checkpoints/best-epoch=6.ckpt.
+Mac inference export and reports under LLM4OR/experiments/phase10/cloud/.
+NER F1 0.884689. E0 0.428205 and E1 0.400000 on 99 Dev.
+Next investigate missing constraint directions and variable aliases. See
+PHASE10_RESULTS.md and END_TO_END_INTERFACE.md.
+
+## Historical cs68 preparation
 
 ## Repository
 

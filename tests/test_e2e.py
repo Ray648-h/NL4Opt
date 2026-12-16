@@ -40,6 +40,16 @@ class BioConversionTests(unittest.TestCase):
 
 
 class Task2InputTests(unittest.TestCase):
+    def test_gold_cannot_create_prompts_or_variables(self):
+        from scripts.phase10_pipeline import records
+        row = dict(problem_id="p", document=DOCUMENT, tokens=TOKENS,
+                   bio_tags=["O"] * len(TOKENS), order_mapping={"gold": 0},
+                   entities=[{"label":"OBJ_DIR"}], const_declarations=[{}],
+                   obj_declaration={"direction":"maximize"})
+        prompts, report = records(row)
+        self.assertEqual(prompts, [])
+        self.assertEqual(report["predicted_variable_count"], 0)
+
     def test_prediction_only_records(self):
         tags = ["O", "B-VAR", "O", "B-VAR", "I-VAR", "O", "B-OBJ_DIR", "B-OBJ_NAME", "O"]
         spans, _ = bio_tags_to_spans(DOCUMENT, TOKENS, tags)

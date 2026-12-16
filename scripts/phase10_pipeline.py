@@ -11,7 +11,6 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(Path.cwd()))
 from e2e.bio import bio_tags_to_spans
 from e2e.task2_inputs import build_task2_records
-from vigor_opt.io import read_jsonl, write_jsonl
 
 
 def records(row):
@@ -20,6 +19,7 @@ def records(row):
 
 
 def generate(args):
+    from vigor_opt.io import read_jsonl
     from vigor_opt.phase9.checkpoint_loader import load_official_checkpoint
     from vigor_opt.phase9.inference import run_greedy_declaration
     import parsers
