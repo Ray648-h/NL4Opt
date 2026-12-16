@@ -1,0 +1,20 @@
+name: tgen
+channels:
+  - defaults
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - parse=1.19.0
+  - pip=21.2.2
+  - python=3.7.11
+  - pytorch=1.13.1
+  - pytorch-cuda=11.6
+  - transformers=4.15.0
+  - tokenizers=0.10.3
+  - word2number=1.1
+  - beautifulsoup4=4.11.1
+  - lxml=4.9.0
+  - ipython=7.33.0
+  - notebook=6.4.12
+prefix: ~/.miniforge/envs/tgen

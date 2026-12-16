@@ -7,6 +7,16 @@ GPU（CUDA）上完成训练与评测的复现。
 > 原始基线：[nl4opt/nl4opt-subtask2-baseline](https://github.com/nl4opt/nl4opt-subtask2-baseline)
 > （原始说明保留在 [README.baseline.md](README.baseline.md)）
 
+## 仓库内容
+
+本仓库包含 Subtask 2 三种方案的复现，均在 transformers 5.20.2 下跑通：
+
+| 目录 | 方案 | 共享 dev accuracy |
+|---|---|---|
+| 根目录 | 官方基线（BART-base + copy + prompt） | 0.4598 |
+| [`teamlong/`](teamlong/) | 第 3 名 Team Long（官方报告 0.867） | —（代码迁移见 [teamlong/MIGRATION.md](teamlong/MIGRATION.md)） |
+| [`uiuc-nlp/`](uiuc-nlp/) | 第 1 名 Team UIUC-NLP（BART-large + NER 高亮 + copy） | **0.8641**（见 [uiuc-nlp/README.reproduction.md](uiuc-nlp/README.reproduction.md)） |
+
 ## 任务
 
 给定线性规划（LP）题目的自然语言描述，生成其形式化建模（目标函数 + 约束的 XML 表示）。
