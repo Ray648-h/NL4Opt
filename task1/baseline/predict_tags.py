@@ -1,4 +1,5 @@
 import time
+import torch
 
 from torch.utils.data import DataLoader
 from tqdm import tqdm
@@ -10,10 +11,11 @@ if __name__ == '__main__':
     sg = parse_args()
 
     # load the dataset first
-    test_data = get_reader(file_path=sg.test, target_vocab=get_tagset(sg.iob_tagging), max_instances=sg.max_instances, max_length=sg.max_length)
+    test_data = get_reader(file_path=sg.test, target_vocab=get_tagset(sg.iob_tagging), max_instances=sg.max_instances, max_length=sg.max_length, encoder_model=sg.encoder_model)
 
     model, model_file = load_model(sg.model, tag_to_id=get_tagset(sg.iob_tagging))
     model = model.to(sg.cuda)
+    model.eval()
     # use pytorch lightnings saver here.
     eval_file = get_out_filename(sg.out_dir, model_file, prefix=sg.prefix)
 
@@ -21,7 +23,8 @@ if __name__ == '__main__':
     out_str = ''
     index = 0
     for batch in tqdm(test_dataloaders, total=len(test_dataloaders)):
-        pred_tags = model.predict_tags(batch, device=sg.cuda)
+        with torch.no_grad():
+            pred_tags = model.predict_tags(batch, device=sg.cuda)
 
         for pred_tag_inst in pred_tags:
             out_str += '\n'.join(pred_tag_inst)

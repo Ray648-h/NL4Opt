@@ -1,0 +1,902 @@
+{
+  "generation_count": 99,
+  "conll_count": 99,
+  "status_counts": {
+    "matched": 99
+  },
+  "alignment_rate": 1.0,
+  "unmatched_conll_indices": [],
+  "mappings": [
+    {
+      "problem_id": "-640645082",
+      "status": "matched",
+      "conll_index": 16,
+      "candidate_indices": [
+        16
+      ],
+      "token_count": 88
+    },
+    {
+      "problem_id": "892653388",
+      "status": "matched",
+      "conll_index": 15,
+      "candidate_indices": [
+        15
+      ],
+      "token_count": 125
+    },
+    {
+      "problem_id": "793774916",
+      "status": "matched",
+      "conll_index": 18,
+      "candidate_indices": [
+        18
+      ],
+      "token_count": 115
+    },
+    {
+      "problem_id": "1962552394",
+      "status": "matched",
+      "conll_index": 17,
+      "candidate_indices": [
+        17
+      ],
+      "token_count": 147
+    },
+    {
+      "problem_id": "2117951416",
+      "status": "matched",
+      "conll_index": 11,
+      "candidate_indices": [
+        11
+      ],
+      "token_count": 91
+    },
+    {
+      "problem_id": "-176363722",
+      "status": "matched",
+      "conll_index": 14,
+      "candidate_indices": [
+        14
+      ],
+      "token_count": 112
+    },
+    {
+      "problem_id": "-1501301743",
+      "status": "matched",
+      "conll_index": 10,
+      "candidate_indices": [
+        10
+      ],
+      "token_count": 148
+    },
+    {
+      "problem_id": "-106908195",
+      "status": "matched",
+      "conll_index": 8,
+      "candidate_indices": [
+        8
+      ],
+      "token_count": 107
+    },
+    {
+      "problem_id": "368302984",
+      "status": "matched",
+      "conll_index": 13,
+      "candidate_indices": [
+        13
+      ],
+      "token_count": 100
+    },
+    {
+      "problem_id": "-1904284746",
+      "status": "matched",
+      "conll_index": 1,
+      "candidate_indices": [
+        1
+      ],
+      "token_count": 125
+    },
+    {
+      "problem_id": "-580767881",
+      "status": "matched",
+      "conll_index": 7,
+      "candidate_indices": [
+        7
+      ],
+      "token_count": 130
+    },
+    {
+      "problem_id": "1775140418",
+      "status": "matched",
+      "conll_index": 5,
+      "candidate_indices": [
+        5
+      ],
+      "token_count": 128
+    },
+    {
+      "problem_id": "-551748874",
+      "status": "matched",
+      "conll_index": 3,
+      "candidate_indices": [
+        3
+      ],
+      "token_count": 119
+    },
+    {
+      "problem_id": "-927748635",
+      "status": "matched",
+      "conll_index": 4,
+      "candidate_indices": [
+        4
+      ],
+      "token_count": 119
+    },
+    {
+      "problem_id": "-934921495",
+      "status": "matched",
+      "conll_index": 9,
+      "candidate_indices": [
+        9
+      ],
+      "token_count": 131
+    },
+    {
+      "problem_id": "1213406437",
+      "status": "matched",
+      "conll_index": 0,
+      "candidate_indices": [
+        0
+      ],
+      "token_count": 99
+    },
+    {
+      "problem_id": "2042898874",
+      "status": "matched",
+      "conll_index": 2,
+      "candidate_indices": [
+        2
+      ],
+      "token_count": 152
+    },
+    {
+      "problem_id": "1778958258",
+      "status": "matched",
+      "conll_index": 6,
+      "candidate_indices": [
+        6
+      ],
+      "token_count": 103
+    },
+    {
+      "problem_id": "-996226930",
+      "status": "matched",
+      "conll_index": 12,
+      "candidate_indices": [
+        12
+      ],
+      "token_count": 112
+    },
+    {
+      "problem_id": "1670020945",
+      "status": "matched",
+      "conll_index": 22,
+      "candidate_indices": [
+        22
+      ],
+      "token_count": 117
+    },
+    {
+      "problem_id": "-1684549839",
+      "status": "matched",
+      "conll_index": 19,
+      "candidate_indices": [
+        19
+      ],
+      "token_count": 102
+    },
+    {
+      "problem_id": "-188381292",
+      "status": "matched",
+      "conll_index": 21,
+      "candidate_indices": [
+        21
+      ],
+      "token_count": 96
+    },
+    {
+      "problem_id": "-1577213425",
+      "status": "matched",
+      "conll_index": 20,
+      "candidate_indices": [
+        20
+      ],
+      "token_count": 100
+    },
+    {
+      "problem_id": "1319496932",
+      "status": "matched",
+      "conll_index": 23,
+      "candidate_indices": [
+        23
+      ],
+      "token_count": 100
+    },
+    {
+      "problem_id": "584268166",
+      "status": "matched",
+      "conll_index": 52,
+      "candidate_indices": [
+        52
+      ],
+      "token_count": 146
+    },
+    {
+      "problem_id": "562583112",
+      "status": "matched",
+      "conll_index": 79,
+      "candidate_indices": [
+        79
+      ],
+      "token_count": 118
+    },
+    {
+      "problem_id": "-1188104412",
+      "status": "matched",
+      "conll_index": 37,
+      "candidate_indices": [
+        37
+      ],
+      "token_count": 181
+    },
+    {
+      "problem_id": "-156815021",
+      "status": "matched",
+      "conll_index": 68,
+      "candidate_indices": [
+        68
+      ],
+      "token_count": 118
+    },
+    {
+      "problem_id": "690843809",
+      "status": "matched",
+      "conll_index": 81,
+      "candidate_indices": [
+        81
+      ],
+      "token_count": 86
+    },
+    {
+      "problem_id": "-1194187124",
+      "status": "matched",
+      "conll_index": 31,
+      "candidate_indices": [
+        31
+      ],
+      "token_count": 182
+    },
+    {
+      "problem_id": "-491780757",
+      "status": "matched",
+      "conll_index": 55,
+      "candidate_indices": [
+        55
+      ],
+      "token_count": 147
+    },
+    {
+      "problem_id": "901713880",
+      "status": "matched",
+      "conll_index": 54,
+      "candidate_indices": [
+        54
+      ],
+      "token_count": 104
+    },
+    {
+      "problem_id": "-458048177",
+      "status": "matched",
+      "conll_index": 66,
+      "candidate_indices": [
+        66
+      ],
+      "token_count": 116
+    },
+    {
+      "problem_id": "-1303541177",
+      "status": "matched",
+      "conll_index": 48,
+      "candidate_indices": [
+        48
+      ],
+      "token_count": 123
+    },
+    {
+      "problem_id": "947008343",
+      "status": "matched",
+      "conll_index": 80,
+      "candidate_indices": [
+        80
+      ],
+      "token_count": 110
+    },
+    {
+      "problem_id": "471112257",
+      "status": "matched",
+      "conll_index": 28,
+      "candidate_indices": [
+        28
+      ],
+      "token_count": 102
+    },
+    {
+      "problem_id": "882129265",
+      "status": "matched",
+      "conll_index": 29,
+      "candidate_indices": [
+        29
+      ],
+      "token_count": 152
+    },
+    {
+      "problem_id": "648491494",
+      "status": "matched",
+      "conll_index": 97,
+      "candidate_indices": [
+        97
+      ],
+      "token_count": 85
+    },
+    {
+      "problem_id": "-356853555",
+      "status": "matched",
+      "conll_index": 90,
+      "candidate_indices": [
+        90
+      ],
+      "token_count": 114
+    },
+    {
+      "problem_id": "-1211890581",
+      "status": "matched",
+      "conll_index": 71,
+      "candidate_indices": [
+        71
+      ],
+      "token_count": 106
+    },
+    {
+      "problem_id": "-1603423876",
+      "status": "matched",
+      "conll_index": 45,
+      "candidate_indices": [
+        45
+      ],
+      "token_count": 116
+    },
+    {
+      "problem_id": "343813684",
+      "status": "matched",
+      "conll_index": 56,
+      "candidate_indices": [
+        56
+      ],
+      "token_count": 134
+    },
+    {
+      "problem_id": "558300309",
+      "status": "matched",
+      "conll_index": 44,
+      "candidate_indices": [
+        44
+      ],
+      "token_count": 115
+    },
+    {
+      "problem_id": "-1379231929",
+      "status": "matched",
+      "conll_index": 34,
+      "candidate_indices": [
+        34
+      ],
+      "token_count": 91
+    },
+    {
+      "problem_id": "-1829385566",
+      "status": "matched",
+      "conll_index": 88,
+      "candidate_indices": [
+        88
+      ],
+      "token_count": 105
+    },
+    {
+      "problem_id": "542112273",
+      "status": "matched",
+      "conll_index": 74,
+      "candidate_indices": [
+        74
+      ],
+      "token_count": 126
+    },
+    {
+      "problem_id": "1367844202",
+      "status": "matched",
+      "conll_index": 25,
+      "candidate_indices": [
+        25
+      ],
+      "token_count": 93
+    },
+    {
+      "problem_id": "1030062804",
+      "status": "matched",
+      "conll_index": 65,
+      "candidate_indices": [
+        65
+      ],
+      "token_count": 117
+    },
+    {
+      "problem_id": "-1362864316",
+      "status": "matched",
+      "conll_index": 72,
+      "candidate_indices": [
+        72
+      ],
+      "token_count": 108
+    },
+    {
+      "problem_id": "1738481857",
+      "status": "matched",
+      "conll_index": 67,
+      "candidate_indices": [
+        67
+      ],
+      "token_count": 132
+    },
+    {
+      "problem_id": "-1003923679",
+      "status": "matched",
+      "conll_index": 49,
+      "candidate_indices": [
+        49
+      ],
+      "token_count": 158
+    },
+    {
+      "problem_id": "691521231",
+      "status": "matched",
+      "conll_index": 57,
+      "candidate_indices": [
+        57
+      ],
+      "token_count": 104
+    },
+    {
+      "problem_id": "31495053",
+      "status": "matched",
+      "conll_index": 38,
+      "candidate_indices": [
+        38
+      ],
+      "token_count": 105
+    },
+    {
+      "problem_id": "1122311364",
+      "status": "matched",
+      "conll_index": 70,
+      "candidate_indices": [
+        70
+      ],
+      "token_count": 124
+    },
+    {
+      "problem_id": "1206867214",
+      "status": "matched",
+      "conll_index": 39,
+      "candidate_indices": [
+        39
+      ],
+      "token_count": 108
+    },
+    {
+      "problem_id": "-1028228232",
+      "status": "matched",
+      "conll_index": 63,
+      "candidate_indices": [
+        63
+      ],
+      "token_count": 109
+    },
+    {
+      "problem_id": "381702316",
+      "status": "matched",
+      "conll_index": 77,
+      "candidate_indices": [
+        77
+      ],
+      "token_count": 136
+    },
+    {
+      "problem_id": "1426711389",
+      "status": "matched",
+      "conll_index": 95,
+      "candidate_indices": [
+        95
+      ],
+      "token_count": 77
+    },
+    {
+      "problem_id": "-1384117219",
+      "status": "matched",
+      "conll_index": 61,
+      "candidate_indices": [
+        61
+      ],
+      "token_count": 127
+    },
+    {
+      "problem_id": "172061722",
+      "status": "matched",
+      "conll_index": 91,
+      "candidate_indices": [
+        91
+      ],
+      "token_count": 107
+    },
+    {
+      "problem_id": "1455902979",
+      "status": "matched",
+      "conll_index": 36,
+      "candidate_indices": [
+        36
+      ],
+      "token_count": 144
+    },
+    {
+      "problem_id": "-188754660",
+      "status": "matched",
+      "conll_index": 50,
+      "candidate_indices": [
+        50
+      ],
+      "token_count": 119
+    },
+    {
+      "problem_id": "-1091195781",
+      "status": "matched",
+      "conll_index": 93,
+      "candidate_indices": [
+        93
+      ],
+      "token_count": 105
+    },
+    {
+      "problem_id": "-920265113",
+      "status": "matched",
+      "conll_index": 82,
+      "candidate_indices": [
+        82
+      ],
+      "token_count": 107
+    },
+    {
+      "problem_id": "-641246185",
+      "status": "matched",
+      "conll_index": 94,
+      "candidate_indices": [
+        94
+      ],
+      "token_count": 142
+    },
+    {
+      "problem_id": "-668544637",
+      "status": "matched",
+      "conll_index": 73,
+      "candidate_indices": [
+        73
+      ],
+      "token_count": 133
+    },
+    {
+      "problem_id": "-206261087",
+      "status": "matched",
+      "conll_index": 62,
+      "candidate_indices": [
+        62
+      ],
+      "token_count": 132
+    },
+    {
+      "problem_id": "-577606329",
+      "status": "matched",
+      "conll_index": 24,
+      "candidate_indices": [
+        24
+      ],
+      "token_count": 101
+    },
+    {
+      "problem_id": "-1784457731",
+      "status": "matched",
+      "conll_index": 86,
+      "candidate_indices": [
+        86
+      ],
+      "token_count": 118
+    },
+    {
+      "problem_id": "-1633326119",
+      "status": "matched",
+      "conll_index": 96,
+      "candidate_indices": [
+        96
+      ],
+      "token_count": 120
+    },
+    {
+      "problem_id": "-659035994",
+      "status": "matched",
+      "conll_index": 42,
+      "candidate_indices": [
+        42
+      ],
+      "token_count": 110
+    },
+    {
+      "problem_id": "-706167573",
+      "status": "matched",
+      "conll_index": 35,
+      "candidate_indices": [
+        35
+      ],
+      "token_count": 164
+    },
+    {
+      "problem_id": "-978446117",
+      "status": "matched",
+      "conll_index": 43,
+      "candidate_indices": [
+        43
+      ],
+      "token_count": 106
+    },
+    {
+      "problem_id": "1062319269",
+      "status": "matched",
+      "conll_index": 59,
+      "candidate_indices": [
+        59
+      ],
+      "token_count": 98
+    },
+    {
+      "problem_id": "-537539268",
+      "status": "matched",
+      "conll_index": 27,
+      "candidate_indices": [
+        27
+      ],
+      "token_count": 111
+    },
+    {
+      "problem_id": "1947901559",
+      "status": "matched",
+      "conll_index": 47,
+      "candidate_indices": [
+        47
+      ],
+      "token_count": 131
+    },
+    {
+      "problem_id": "1824796169",
+      "status": "matched",
+      "conll_index": 76,
+      "candidate_indices": [
+        76
+      ],
+      "token_count": 147
+    },
+    {
+      "problem_id": "-1910834629",
+      "status": "matched",
+      "conll_index": 89,
+      "candidate_indices": [
+        89
+      ],
+      "token_count": 113
+    },
+    {
+      "problem_id": "-1292542531",
+      "status": "matched",
+      "conll_index": 53,
+      "candidate_indices": [
+        53
+      ],
+      "token_count": 126
+    },
+    {
+      "problem_id": "2114430988",
+      "status": "matched",
+      "conll_index": 75,
+      "candidate_indices": [
+        75
+      ],
+      "token_count": 191
+    },
+    {
+      "problem_id": "-254808664",
+      "status": "matched",
+      "conll_index": 64,
+      "candidate_indices": [
+        64
+      ],
+      "token_count": 120
+    },
+    {
+      "problem_id": "85177523",
+      "status": "matched",
+      "conll_index": 87,
+      "candidate_indices": [
+        87
+      ],
+      "token_count": 114
+    },
+    {
+      "problem_id": "-1873921235",
+      "status": "matched",
+      "conll_index": 83,
+      "candidate_indices": [
+        83
+      ],
+      "token_count": 69
+    },
+    {
+      "problem_id": "-654999513",
+      "status": "matched",
+      "conll_index": 92,
+      "candidate_indices": [
+        92
+      ],
+      "token_count": 112
+    },
+    {
+      "problem_id": "-594806556",
+      "status": "matched",
+      "conll_index": 84,
+      "candidate_indices": [
+        84
+      ],
+      "token_count": 86
+    },
+    {
+      "problem_id": "141730788",
+      "status": "matched",
+      "conll_index": 33,
+      "candidate_indices": [
+        33
+      ],
+      "token_count": 189
+    },
+    {
+      "problem_id": "439170086",
+      "status": "matched",
+      "conll_index": 98,
+      "candidate_indices": [
+        98
+      ],
+      "token_count": 81
+    },
+    {
+      "problem_id": "-1447728775",
+      "status": "matched",
+      "conll_index": 32,
+      "candidate_indices": [
+        32
+      ],
+      "token_count": 123
+    },
+    {
+      "problem_id": "-955370712",
+      "status": "matched",
+      "conll_index": 46,
+      "candidate_indices": [
+        46
+      ],
+      "token_count": 124
+    },
+    {
+      "problem_id": "-1389517053",
+      "status": "matched",
+      "conll_index": 60,
+      "candidate_indices": [
+        60
+      ],
+      "token_count": 142
+    },
+    {
+      "problem_id": "137282577",
+      "status": "matched",
+      "conll_index": 26,
+      "candidate_indices": [
+        26
+      ],
+      "token_count": 142
+    },
+    {
+      "problem_id": "-1846151655",
+      "status": "matched",
+      "conll_index": 30,
+      "candidate_indices": [
+        30
+      ],
+      "token_count": 155
+    },
+    {
+      "problem_id": "1392566545",
+      "status": "matched",
+      "conll_index": 85,
+      "candidate_indices": [
+        85
+      ],
+      "token_count": 96
+    },
+    {
+      "problem_id": "38885939",
+      "status": "matched",
+      "conll_index": 58,
+      "candidate_indices": [
+        58
+      ],
+      "token_count": 123
+    },
+    {
+      "problem_id": "709701618",
+      "status": "matched",
+      "conll_index": 41,
+      "candidate_indices": [
+        41
+      ],
+      "token_count": 125
+    },
+    {
+      "problem_id": "987782367",
+      "status": "matched",
+      "conll_index": 69,
+      "candidate_indices": [
+        69
+      ],
+      "token_count": 133
+    },
+    {
+      "problem_id": "-2043853315",
+      "status": "matched",
+      "conll_index": 78,
+      "candidate_indices": [
+        78
+      ],
+      "token_count": 131
+    },
+    {
+      "problem_id": "-279354943",
+      "status": "matched",
+      "conll_index": 51,
+      "candidate_indices": [
+        51
+      ],
+      "token_count": 134
+    },
+    {
+      "problem_id": "-1394768760",
+      "status": "matched",
+      "conll_index": 40,
+      "candidate_indices": [
+        40
+      ],
+      "token_count": 101
+    }
+  ]
+}
