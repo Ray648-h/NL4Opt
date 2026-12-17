@@ -16,7 +16,8 @@ tok.add_tokens(constants.SPECIAL_TOKENS)            # 追加 30 个 NL4Opt 标�
 ## vocab 大小
 
 - bart-large 基础 vocab = 50265
-- `+ SPECIAL_TOKENS(30) = 50295`
+- SPECIAL_TOKENS 名义上 30 个，但 `ONE_TOKEN='ONE'` 已存在于 bart 词表（ID 16646），`add_tokens` 只真正新增 29 个
+- 实际 vocab = 50265 + 29 = **50294**
 - 对应 `best-checkpoint.mdl` 中 `resize_token_embeddings` 之后的维度，加载权重时二者必须一致，否则报 size mismatch。
 
 ## 文件来源
