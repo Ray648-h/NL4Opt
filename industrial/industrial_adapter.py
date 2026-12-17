@@ -230,15 +230,21 @@ def build_demo_problem() -> LinearProblem:
 # --------------------------------------------------------------------------- #
 
 
-def problem_ir_to_jsonl(ir) -> Optional[dict]:
+def problem_ir_to_jsonl(ir, problem_input=None) -> Optional[dict]:
     """Convert a parsed :class:`ProblemIR` if it is expressible; else ``None``.
 
-    Real MIPLIB-NL instances are MILP (binary/integer variables, indexed sets,
-    summations, equalities), so none are expressible and this returns ``None``.
-    Extracting numeric terms from arbitrary ``model.md`` LaTeX — and extending
-    the NL4Opt parser to integer/binary/indexed structure — is the follow-on
-    "Parser 扩展实验" work, deliberately not faked here.
+    Explicit LinearProblem objects use V1. Expanded Linear objects require
+    a separately prepared business input and use the IndustrialLinear schema.
+    Unresolved symbolic LaTeX remains unsupported.
     """
+    if isinstance(ir, LinearProblem):
+        return spec_to_jsonl(ir)
+    if problem_input is not None:
+        from linear11 import Linear
+        if isinstance(ir, Linear) and ir.source == problem_input["problem_id"]:
+            return {ir.source: dict(document=problem_input["document"],
+                                    schema="IndustrialLinear", target=ir.validate().xml())}
+        raise ValueError("expected matching expanded IndustrialLinear IR")
     return None
 
 

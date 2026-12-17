@@ -1,5 +1,11 @@
 # NL4Opt project state
 
+## Phase 11 — 2026-12-17
+
+See PHASE11_RESULTS.md for industrial data, archive replay and GPU NER.
+The Mac workspace START_HERE.md and research_guide live outside Git.
+Team Long generation and UIUC checkpoints remain unavailable.
+
 Updated 2026-12-17. Cloud run supersedes the cs68 preparation notes below.
 
 The nl4opt-cloud checkout at /home/easyai/nl4opt/NL4Opt used base 72513fa
