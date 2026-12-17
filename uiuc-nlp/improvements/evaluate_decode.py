@@ -93,6 +93,8 @@ def main():
     ap.add_argument('--gpu', type=int, default=0)
     ap.add_argument('--batch', type=int, default=2)
     ap.add_argument('--limit', type=int, default=0, help='only decode first N examples (0 = all)')
+    ap.add_argument('--penalties', default='2,5', help='comma-separated soft penalties (logit subtraction) for the ablation')
+    ap.add_argument('--out-dir', default='.', help='directory to write results_pred_*.json into')
     args = ap.parse_args()
 
     config = Config.from_json_file(args.config)
@@ -117,9 +119,13 @@ def main():
     strategies = [
         ('greedy', 1, None),
         (f'beam{args.beam}', args.beam, None),
-        (f'constrained-beam{args.beam}', args.beam, [constrained]),
     ]
+    for p in [float(x) for x in args.penalties.split(',') if x.strip()]:
+        strategies.append((f'soft-beam{args.beam}-{p:g}', args.beam,
+                           [build_constrained_processor(tokenizer, model, penalty=p)]))
+    strategies.append((f'constrained-beam{args.beam}', args.beam, [constrained]))
 
+    os.makedirs(args.out_dir, exist_ok=True)
     print(f"{'strategy':22} {'accuracy':>10} {'parse_rate':>11} {'grammar_validity':>17}")
     for name, beam, lp in strategies:
         pred_ids, pred_texts, gold_texts, doc_ids, oms = decode(
@@ -129,7 +135,7 @@ def main():
         # stash predictions for later error analysis
         out = {'strategy': name, 'metrics': m,
                'pred_texts': pred_texts, 'gold_texts': gold_texts, 'doc_ids': doc_ids}
-        with open(f'results_pred_{name}.json', 'w') as f:
+        with open(os.path.join(args.out_dir, f'results_pred_{name}.json'), 'w') as f:
             json.dump(out, f, ensure_ascii=False)
 
 

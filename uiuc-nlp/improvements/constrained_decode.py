@@ -18,19 +18,29 @@ from improvements.grammar_state import GrammarStateMachine
 
 
 class GrammarConstrainedLogitsProcessor(LogitsProcessor):
-    def __init__(self, grammar: GrammarStateMachine, decoder_start_token_id: int):
+    def __init__(self, grammar: GrammarStateMachine, decoder_start_token_id: int, penalty: float = None):
         self.grammar = grammar
         self.decoder_start = decoder_start_token_id
         self.vocab_size = grammar.vocab_size
+        self.penalty = penalty
         self._mask_cache = {}
+
+    #: sentinel state meaning "prefix has already left the grammar" (reachable
+    #: only under soft decoding, where illegal tokens are allowed at a penalty).
+    DEAD = object()
 
     def _state_for(self, ids):
         # ids is a python list of token ids for one beam, including decoder_start.
         prefix = ids[1:] if (ids and ids[0] == self.decoder_start) else ids
-        return self.grammar.state_from_prefix(prefix, self.decoder_start)
+        try:
+            return self.grammar.state_from_prefix(prefix, self.decoder_start)
+        except (ValueError, AssertionError):
+            return self.DEAD
 
     def _disallow_mask(self, state):
         """Boolean mask of shape (vocab_size,) with True = disallow."""
+        if state is self.DEAD:
+            return torch.zeros(self.vocab_size, dtype=torch.bool)
         if state not in self._mask_cache:
             allowed = self.grammar.allowed_ids(state)
             m = torch.ones(self.vocab_size, dtype=torch.bool)
@@ -43,17 +53,23 @@ class GrammarConstrainedLogitsProcessor(LogitsProcessor):
         for i in range(input_ids.shape[0]):
             state = self._state_for(input_ids[i].tolist())
             disallow = self._disallow_mask(state).to(scores.device)
-            scores[i] = scores[i].masked_fill(disallow, -float('inf'))
+            if self.penalty is None:
+                scores[i] = scores[i].masked_fill(disallow, -float('inf'))
+            else:
+                scores[i] = scores[i] - disallow.float() * self.penalty
         return scores
 
 
-def build_constrained_processor(tokenizer, model) -> GrammarConstrainedLogitsProcessor:
-    """Build a grammar-constrained logits processor for the given model/tokenizer."""
+def build_constrained_processor(tokenizer, model, penalty: float = None) -> GrammarConstrainedLogitsProcessor:
+    """Build a grammar-constrained logits processor for the given model/tokenizer.
+
+    ``penalty=None`` gives hard masking (illegal tokens -> -inf); a finite value
+    gives soft decoding (illegal tokens -> logit - penalty)."""
     grammar = GrammarStateMachine(tokenizer)
     decoder_start = model.bert.config.decoder_start_token_id
     if decoder_start is None:
         decoder_start = tokenizer.eos_token_id  # BART default
-    return GrammarConstrainedLogitsProcessor(grammar, decoder_start)
+    return GrammarConstrainedLogitsProcessor(grammar, decoder_start, penalty=penalty)
 
 
 def is_grammar_valid(grammar: GrammarStateMachine, token_ids, decoder_start: int) -> bool:
