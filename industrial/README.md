@@ -81,7 +81,7 @@ xy）。因此一个实例只要出现以下任一结构即判为「表示能力
 - **验证**：`python validate_samples.py` 通过（round-trip 一致、MILP 最优一致、整性
   间隙符合预期），并经真实 `teamlong/parsers.py` 双向 round-trip 复核。
 - **zero-shot 已跑通（V1 第 6 项，WSL 成熟环境）**：用连续-only checkpoint
-  （`baseline_span` + `baseline_prompt_in_attack_fix_const_2`）经 `evaluate_decode_mix.py`
+  （`baseline_span` + `baseline_prompt_in_attack_fix_const_2`）经 `teamlong/evaluate_decode_mix.py`
   对 `samples.jsonl` 解码（greedy / beam2 / constrained-beam2 三策略），结果在
   `results/zero_shot/results_pred_*.json`。**18/18 条生成声明均无 `<VAR_TYPE>` /
   `[INTEGER]` / `[BINARY]` token**（词表未扩展，模型物理上无法输出整性域），解析后

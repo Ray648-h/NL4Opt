@@ -1,6 +1,6 @@
 """Generate the V1 zero-shot pred/gold comparison report (7 analysis dimensions).
 
-Loads ``results/zero_shot/results_pred_*.json`` (from ``evaluate_decode_mix.py``
+Loads ``results/zero_shot/results_pred_*.json`` (from ``teamlong/evaluate_decode_mix.py``
 in WSL), parses every generated declaration and its gold counterpart, judges
 each of the 7 dimensions the report asks for, and writes a Markdown report to
 ``results/zero_shot/zero_shot_report.md``.
@@ -78,7 +78,7 @@ def _mk() -> list[str]:
         "",
         "模型：NL4Opt Task 2 连续-only 复现 checkpoint（Team Long 架构），",
         "`baseline_span`（目标生成）+ `baseline_prompt_in_attack_fix_const_2`（约束生成），",
-        "`evaluate_decode_mix.py` 混合解码。测试集：`industrial/results/samples.jsonl`（2 个手工",
+        "`teamlong/evaluate_decode_mix.py` 混合解码。测试集：`industrial/results/samples.jsonl`（2 个手工",
         "降维自 MIPLIB-NL 的样本）。参考模型 = 手工 MILP 暴力求解（`validate_samples.py`）。",
         "",
         "> 结论先行：**18/18 条生成声明均无变量域 token**（`<VAR_TYPE>` / `[INTEGER]` /",
