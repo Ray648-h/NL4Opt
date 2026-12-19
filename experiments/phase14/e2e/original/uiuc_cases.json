@@ -1,0 +1,253 @@
+{
+  "MILP_air03": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 313
+  },
+  "MILP_air04": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 312
+  },
+  "MILP_air05": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 374
+  },
+  "MILP_f2gap201600": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 7,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 284
+  },
+  "MILP_f2gap401600": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 286
+  },
+  "MILP_f2gap40400": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 293
+  },
+  "MILP_f2gap801600": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 7,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "option order",
+      "Requirement 0"
+    ],
+    "input_length": 289
+  },
+  "MILP_fast0507": {
+    "parsed": false,
+    "syntax": false,
+    "empty": true,
+    "declarations": 0,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 343
+  },
+  "MILP_flugpl": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "Standard planes",
+      "rental"
+    ],
+    "input_length": 224
+  },
+  "MILP_gen-ip016": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 259
+  },
+  "MILP_sorrell3": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 160
+  },
+  "MILP_sorrell4": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 196
+  },
+  "LP_air03": {
+    "parsed": false,
+    "syntax": false,
+    "empty": true,
+    "declarations": 0,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 294
+  },
+  "LP_air04": {
+    "parsed": false,
+    "syntax": false,
+    "empty": true,
+    "declarations": 0,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 309
+  },
+  "LP_air05": {
+    "parsed": false,
+    "syntax": false,
+    "empty": true,
+    "declarations": 0,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 367
+  },
+  "LP_f2gap201600": {
+    "parsed": false,
+    "syntax": false,
+    "empty": true,
+    "declarations": 0,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 285
+  },
+  "LP_f2gap401600": {
+    "parsed": false,
+    "syntax": false,
+    "empty": true,
+    "declarations": 0,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 283
+  },
+  "LP_f2gap40400": {
+    "parsed": false,
+    "syntax": false,
+    "empty": true,
+    "declarations": 0,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 290
+  },
+  "LP_f2gap801600": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 0,
+    "direction": "minimize",
+    "variables": [
+      "option order"
+    ],
+    "input_length": 286
+  },
+  "LP_fast0507": {
+    "parsed": false,
+    "syntax": false,
+    "empty": true,
+    "declarations": 0,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 336
+  },
+  "LP_flugpl": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "minimize",
+    "variables": [
+      "Standard planes",
+      "rental"
+    ],
+    "input_length": 222
+  },
+  "LP_gen-ip016": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 264
+  },
+  "LP_sorrell3": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 168
+  },
+  "LP_sorrell4": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 7,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 208
+  }
+}

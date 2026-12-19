@@ -1,0 +1,24 @@
+{
+  "seed": 123,
+  "backbone": "microsoft/deberta-v3-large",
+  "lower": false,
+  "batch": 16,
+  "epochs": 15,
+  "patience": 3,
+  "encoder_lr": 1e-05,
+  "head_lr": 5e-05,
+  "weight_decay": 0.01,
+  "warmup": 0.1,
+  "clip": 1.0,
+  "selection": "min_dev_loss",
+  "precision": "bf16/CRF fp32",
+  "special": {
+    "pad": 0,
+    "cls": 1,
+    "sep": 2,
+    "bos": 1,
+    "eos": 2,
+    "unk": 3
+  },
+  "revision": "64a8c8eab3e352a784c658aef62be1662607476f"
+}

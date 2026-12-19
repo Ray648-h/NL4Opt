@@ -1,0 +1,1 @@
+{"train": {"max_words": 187, "max_pieces": 197, "exceed50": 713, "lost": 0}, "dev": {"max_words": 191, "max_pieces": 193, "exceed50": 99, "lost": 0}}

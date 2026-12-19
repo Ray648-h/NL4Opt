@@ -1,0 +1,19 @@
+{
+  "stage": "A4",
+  "parser": "official",
+  "problems": 99,
+  "parse_rate": 0.9595959595959596,
+  "syntax_rate": 0.9191919191919192,
+  "empty": 0,
+  "generated_declarations": 387,
+  "max_input": 329,
+  "seconds": 33.02356192501611,
+  "peak_allocated_MiB": 2478.93408203125,
+  "peak_reserved_MiB": 3344.0,
+  "accuracy": 0.7871794871794872,
+  "objectives": 70,
+  "constraints": 239,
+  "total_constraints": 291,
+  "full": 47,
+  "missing_by_count": 11
+}

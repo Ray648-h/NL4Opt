@@ -1,0 +1,322 @@
+{
+  "MILP_air03": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Epsilon",
+      "Beta"
+    ],
+    "input_length": 363
+  },
+  "MILP_air04": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 7,
+    "parsed_constraints": 6,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Epsilon",
+      "Beta"
+    ],
+    "input_length": 362
+  },
+  "MILP_air05": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 8,
+    "parsed_constraints": 7,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Zeta",
+      "Eta",
+      "Delta"
+    ],
+    "input_length": 446
+  },
+  "MILP_f2gap201600": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Zeta",
+      "Alpha",
+      "Delta"
+    ],
+    "input_length": 323
+  },
+  "MILP_f2gap401600": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Epsilon"
+    ],
+    "input_length": 321
+  },
+  "MILP_f2gap40400": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Zeta"
+    ],
+    "input_length": 324
+  },
+  "MILP_f2gap801600": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Epsilon"
+    ],
+    "input_length": 321
+  },
+  "MILP_fast0507": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Zeta",
+      "Delta"
+    ],
+    "input_length": 414
+  },
+  "MILP_flugpl": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "Standard planes",
+      "rental"
+    ],
+    "input_length": 235
+  },
+  "MILP_gen-ip016": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "Gamma",
+      "Alpha",
+      "Delta"
+    ],
+    "input_length": 278
+  },
+  "MILP_sorrell3": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 176
+  },
+  "MILP_sorrell4": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 196
+  },
+  "LP_air03": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 1,
+    "parsed_constraints": 0,
+    "direction": "minimize",
+    "variables": [
+      "Zeta",
+      "Gamma",
+      "Epsilon"
+    ],
+    "input_length": 356
+  },
+  "LP_air04": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 7,
+    "parsed_constraints": 0,
+    "direction": "minimize",
+    "variables": [
+      "Zeta",
+      "Alpha",
+      "Delta",
+      "Epsilon"
+    ],
+    "input_length": 355
+  },
+  "LP_air05": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 1,
+    "parsed_constraints": 0,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Zeta",
+      "Alpha",
+      "Theta"
+    ],
+    "input_length": 439
+  },
+  "LP_f2gap201600": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Zeta",
+      "Alpha",
+      "Epsilon"
+    ],
+    "input_length": 316
+  },
+  "LP_f2gap401600": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Epsilon",
+      "Zeta"
+    ],
+    "input_length": 314
+  },
+  "LP_f2gap40400": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Zeta",
+      "Alpha",
+      "Delta"
+    ],
+    "input_length": 317
+  },
+  "LP_f2gap801600": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Zeta",
+      "Alpha",
+      "Delta"
+    ],
+    "input_length": 314
+  },
+  "LP_fast0507": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "minimize",
+    "variables": [
+      "Gamma",
+      "Zeta",
+      "Alpha"
+    ],
+    "input_length": 407
+  },
+  "LP_flugpl": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "Standard planes",
+      "rental"
+    ],
+    "input_length": 229
+  },
+  "LP_gen-ip016": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "Gamma",
+      "Alpha",
+      "Delta"
+    ],
+    "input_length": 279
+  },
+  "LP_sorrell3": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 184
+  },
+  "LP_sorrell4": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 208
+  }
+}

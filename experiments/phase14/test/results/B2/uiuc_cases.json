@@ -1,0 +1,5470 @@
+{
+  "1117636837": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "sled dogs",
+      "trucks"
+    ],
+    "input_length": 173,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1884763091": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "Color printers",
+      "black and white printers"
+    ],
+    "input_length": 207,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1394927728": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "senior accountants",
+      "junior accountants"
+    ],
+    "input_length": 183,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "294897151": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "apple",
+      "pear"
+    ],
+    "input_length": 207,
+    "fp": 1,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "741805703": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "desk-lamp",
+      "night-lamp"
+    ],
+    "input_length": 207,
+    "fp": 0,
+    "fn": 0,
+    "matched": 5,
+    "reference_constraints": 5,
+    "objective": 1,
+    "full": 1
+  },
+  "2005236115": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "telecom",
+      "healthcare"
+    ],
+    "input_length": 162,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1344881875": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "tomatoes",
+      "potatoes"
+    ],
+    "input_length": 208,
+    "fp": 1,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "85734555": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "wired headphone",
+      "wireless headphone"
+    ],
+    "input_length": 186,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "359376818": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "clothing company",
+      "tech company"
+    ],
+    "input_length": 183,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-450888040": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "carrot",
+      "cucumber"
+    ],
+    "input_length": 236,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "-1044932722": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "fertilizer B",
+      "fertilizer A"
+    ],
+    "input_length": 230,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-836325049": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "condos",
+      "detached houses"
+    ],
+    "input_length": 176,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1130600103": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "regular sandwich",
+      "special sandwich"
+    ],
+    "input_length": 166,
+    "fp": 2,
+    "fn": 0,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "-725478241": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "radio ad",
+      "social media ad"
+    ],
+    "input_length": 271,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "861462634": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "long cable",
+      "short cable"
+    ],
+    "input_length": 198,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1040407495": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "senior citizens",
+      "young adults"
+    ],
+    "input_length": 169,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "1275707149": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "z-tube",
+      "soorchle",
+      "wassa"
+    ],
+    "input_length": 296,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "1588230199": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "chair",
+      "dresser"
+    ],
+    "input_length": 148,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "703345038": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "Feed A",
+      "Feed B"
+    ],
+    "input_length": 154,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1433467400": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "stubby jar",
+      "thin jar"
+    ],
+    "input_length": 183,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1036797903": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "combo package",
+      "banana-haters package"
+    ],
+    "input_length": 201,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "1771352861": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "bread",
+      "cookies"
+    ],
+    "input_length": 172,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1751406188": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "regular glass",
+      "tempered glass"
+    ],
+    "input_length": 204,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-241297255": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "elephant",
+      "tiger"
+    ],
+    "input_length": 164,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1864917274": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "large art piece",
+      "small art piece"
+    ],
+    "input_length": 228,
+    "fp": 0,
+    "fn": 1,
+    "matched": 5,
+    "reference_constraints": 5,
+    "objective": 1,
+    "full": 0
+  },
+  "-38441702": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "apartments",
+      "townhouses"
+    ],
+    "input_length": 177,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1536845616": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "Zodiac",
+      "Sunny"
+    ],
+    "input_length": 226,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-495039680": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "model train",
+      "model plane"
+    ],
+    "input_length": 163,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1713743137": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "phone",
+      "laptop"
+    ],
+    "input_length": 235,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-382781648": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "regular mix",
+      "sour surprise mix"
+    ],
+    "input_length": 206,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1361923588": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "Phones",
+      "laptops"
+    ],
+    "input_length": 213,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1248158471": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "regular desktop",
+      "premium desktop"
+    ],
+    "input_length": 155,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-889698619": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "regular model",
+      "premium model"
+    ],
+    "input_length": 199,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1178527024": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "Long desks",
+      "Short desks"
+    ],
+    "input_length": 163,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-964250787": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "Fertilizer C",
+      "Fertilizer Y"
+    ],
+    "input_length": 186,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1703643437": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "pill A",
+      "pill B"
+    ],
+    "input_length": 196,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "2051029907": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "Oil Max",
+      "Oil Max Pro"
+    ],
+    "input_length": 220,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-22176003": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "mango",
+      "guava"
+    ],
+    "input_length": 229,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "-451843339": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "drink B",
+      "drink A"
+    ],
+    "input_length": 223,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "118256182": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 7,
+    "parsed_constraints": 6,
+    "direction": "maximize",
+    "variables": [
+      "chocolate ice cream",
+      "vanilla ice cream"
+    ],
+    "input_length": 268,
+    "fp": 2,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 6,
+    "objective": 1,
+    "full": 0
+  },
+  "811663079": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "potatoes",
+      "cucumbers"
+    ],
+    "input_length": 207,
+    "fp": 1,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "-2081282851": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "vinyl planks",
+      "hardwood"
+    ],
+    "input_length": 240,
+    "fp": 0,
+    "fn": 0,
+    "matched": 5,
+    "reference_constraints": 5,
+    "objective": 1,
+    "full": 1
+  },
+  "2017354998": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "old farm",
+      "new farm"
+    ],
+    "input_length": 231,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-816513289": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "Rice",
+      "Kebab"
+    ],
+    "input_length": 190,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1296070793": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "scooter",
+      "bike"
+    ],
+    "input_length": 190,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1965714403": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "raspberries",
+      "blueberries"
+    ],
+    "input_length": 194,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "1204240087": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "vegetables",
+      "fruits"
+    ],
+    "input_length": 159,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-864701644": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "bagels",
+      "croissants"
+    ],
+    "input_length": 203,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "207812519": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "factory 1",
+      "factory 2"
+    ],
+    "input_length": 206,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "1606486655": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "pumpkins",
+      "turnips"
+    ],
+    "input_length": 187,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "204200639": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "staff teachers",
+      "substitute teachers"
+    ],
+    "input_length": 132,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-710890866": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "high intensity drill",
+      "low intensity drill"
+    ],
+    "input_length": 213,
+    "fp": 0,
+    "fn": 1,
+    "matched": 3,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "103572338": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "dine-in place",
+      "food-truck"
+    ],
+    "input_length": 163,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1913311520": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "Process A",
+      "Process B"
+    ],
+    "input_length": 155,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1124566219": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "miter saw",
+      "circular saw"
+    ],
+    "input_length": 186,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1969046840": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "windrower",
+      "hay harvester"
+    ],
+    "input_length": 223,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "-1576429501": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "wrap",
+      "platter"
+    ],
+    "input_length": 206,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1066222271": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "cash-based machine",
+      "card-only machine"
+    ],
+    "input_length": 227,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1838800424": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "glass jar",
+      "plastic jar"
+    ],
+    "input_length": 165,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "431521997": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "mango bubble tea",
+      "lychee bubble tea"
+    ],
+    "input_length": 221,
+    "fp": 1,
+    "fn": 1,
+    "matched": 2,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "-1744875694": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "seasonal snow remover",
+      "permanent snow remover"
+    ],
+    "input_length": 149,
+    "fp": 3,
+    "fn": 0,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-847055511": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "new model furnace",
+      "old model"
+    ],
+    "input_length": 206,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "-1681245352": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "rural factory",
+      "urban factory"
+    ],
+    "input_length": 138,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "1051552533": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "counter-top sized",
+      "fridge sized one"
+    ],
+    "input_length": 189,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "454157274": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "large container",
+      "small container"
+    ],
+    "input_length": 176,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-437895545": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "large oil well",
+      "small oil well"
+    ],
+    "input_length": 221,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1979635456": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "almond croissant",
+      "pistachio croissant"
+    ],
+    "input_length": 218,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1789644271": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "gas grill",
+      "electric grill"
+    ],
+    "input_length": 226,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-1766223663": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "kids size bottle",
+      "adult size bottle"
+    ],
+    "input_length": 180,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1151835649": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "brownie",
+      "lemon square"
+    ],
+    "input_length": 208,
+    "fp": 3,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "1636951466": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "Nurses",
+      "pharmacists"
+    ],
+    "input_length": 156,
+    "fp": 3,
+    "fn": 0,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "267694031": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "top-loading model",
+      "front-loading model"
+    ],
+    "input_length": 243,
+    "fp": 2,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 4,
+    "objective": 0,
+    "full": 0
+  },
+  "902707159": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "small branch",
+      "large branch"
+    ],
+    "input_length": 143,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-691402093": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "regular van",
+      "hybrid van"
+    ],
+    "input_length": 159,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-2012603375": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "process with a catalyst",
+      "with a catalyst"
+    ],
+    "input_length": 176,
+    "fp": 3,
+    "fn": 0,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-2001553884": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "traditional machine",
+      "modern machine"
+    ],
+    "input_length": 209,
+    "fp": 3,
+    "fn": 0,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "-1584110645": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "light grilled cheese sandwich",
+      "heavy grilled cheese sandwich"
+    ],
+    "input_length": 214,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-642253022": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "dual model stamping",
+      "single model stamping"
+    ],
+    "input_length": 245,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-468779640": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "large crate",
+      "small crate"
+    ],
+    "input_length": 170,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1605420061": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "chocolate crepe",
+      "peanut butter crepe"
+    ],
+    "input_length": 217,
+    "fp": 3,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "-1409151968": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "regular fire fighter",
+      "emergency fire fighter"
+    ],
+    "input_length": 150,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-2027758451": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "motion activated",
+      "manual"
+    ],
+    "input_length": 210,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "844555197": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "small shop",
+      "large shop"
+    ],
+    "input_length": 150,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-397147458": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "4-wheeler vehicle",
+      "3-wheeler vehicle"
+    ],
+    "input_length": 181,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1807877749": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "experiment alpha",
+      "experiment beta"
+    ],
+    "input_length": 162,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1809449648": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "net",
+      "fishing line"
+    ],
+    "input_length": 200,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "498603121": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "mocha",
+      "regular coffee"
+    ],
+    "input_length": 207,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1165597365": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "manual slicer",
+      "automatic slicer"
+    ],
+    "input_length": 250,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-24265158": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "glass bottle",
+      "plastic bottle"
+    ],
+    "input_length": 167,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1540907330": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "goat curry",
+      "chicken curry"
+    ],
+    "input_length": 199,
+    "fp": 3,
+    "fn": 1,
+    "matched": 1,
+    "reference_constraints": 4,
+    "objective": 0,
+    "full": 0
+  },
+  "-1363773320": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "full time workers",
+      "part time workers"
+    ],
+    "input_length": 163,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "410247479": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "machine A",
+      "Machine B"
+    ],
+    "input_length": 193,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "-742925976": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "medium sized factory",
+      "small factory"
+    ],
+    "input_length": 144,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-1603650758": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "Generator A",
+      "Generator B"
+    ],
+    "input_length": 183,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "2024321843": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "Chemical reaction A",
+      "Chemical reaction B"
+    ],
+    "input_length": 173,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1168196894": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "heap leaching",
+      "vat leaching"
+    ],
+    "input_length": 240,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "492091808": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "milk chocolate bar",
+      "dark chocolate bar"
+    ],
+    "input_length": 204,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1333247991": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "premium model",
+      "regular model"
+    ],
+    "input_length": 215,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "2084816058": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "vintage bottle",
+      "regular bottle"
+    ],
+    "input_length": 171,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1268238141": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "peach flavored candy",
+      "cherry flavored candy"
+    ],
+    "input_length": 206,
+    "fp": 2,
+    "fn": 1,
+    "matched": 1,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "-272035411": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "pill 1",
+      "pill 2"
+    ],
+    "input_length": 205,
+    "fp": 1,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "766541281": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "alpha brand drink",
+      "omega brand drink"
+    ],
+    "input_length": 210,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-361200173": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "beaker 1",
+      "beaker 2"
+    ],
+    "input_length": 234,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-271434326": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "large bone",
+      "small bone"
+    ],
+    "input_length": 182,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-854940425": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "orange juice",
+      "apple juice"
+    ],
+    "input_length": 216,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1283305022": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "cleansing chemical",
+      "odor-removing chemical"
+    ],
+    "input_length": 198,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-38093970": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Factory 1",
+      "factory 2"
+    ],
+    "input_length": 197,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "1625239928": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "fish meal",
+      "chicken meal"
+    ],
+    "input_length": 218,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-950198491": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "regular batch",
+      "premium batch"
+    ],
+    "input_length": 253,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "-1173119684": {
+    "parsed": true,
+    "syntax": false,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "automatic machine",
+      "manual machine"
+    ],
+    "input_length": 180,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1637604355": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "syrup 1",
+      "syrup 2"
+    ],
+    "input_length": 218,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1023375267": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "crab cake",
+      "lobster roll"
+    ],
+    "input_length": 221,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1602930125": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "demonstration 1",
+      "demonstration 2"
+    ],
+    "input_length": 227,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1402521519": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "children's vaccine",
+      "adult vaccine"
+    ],
+    "input_length": 188,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1765797791": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "apple flavored baby food",
+      "carrot flavored baby"
+    ],
+    "input_length": 213,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "406925003": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "fertilizer",
+      "seeds"
+    ],
+    "input_length": 189,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "279930346": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Factory 1",
+      "Factory 2"
+    ],
+    "input_length": 211,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1187069645": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "burger",
+      "pizza"
+    ],
+    "input_length": 209,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-443483964": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "vitamin shots",
+      "vitamin pills"
+    ],
+    "input_length": 255,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "2041857060": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "electronic thermometer",
+      "regular thermometer"
+    ],
+    "input_length": 202,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "-1927179020": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "machine 1",
+      "machine 2"
+    ],
+    "input_length": 226,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-76205225": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "ramen",
+      "fries"
+    ],
+    "input_length": 186,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1727241372": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "cheap box",
+      "expensive box"
+    ],
+    "input_length": 220,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1475265046": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "sleeping pill",
+      "painkiller pill"
+    ],
+    "input_length": 181,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-596972682": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "gummy",
+      "pill"
+    ],
+    "input_length": 199,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-530211023": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "anxiety medication",
+      "anti-depressant"
+    ],
+    "input_length": 185,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-355557676": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Machine 1",
+      "Machine 2"
+    ],
+    "input_length": 203,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-534201937": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "almonds",
+      "cashews"
+    ],
+    "input_length": 208,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1862321313": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "liquid hand sanitizer",
+      "foam hand sanitizer"
+    ],
+    "input_length": 238,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "-1911316210": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "throat swab",
+      "nasal swab"
+    ],
+    "input_length": 169,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1819716628": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "pain killer 1",
+      "pain killer 2"
+    ],
+    "input_length": 234,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1832353699": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "banana",
+      "mango"
+    ],
+    "input_length": 194,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-724293739": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "table 1",
+      "table 2"
+    ],
+    "input_length": 222,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-2028768463": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "nighttime pill",
+      "daytime pill"
+    ],
+    "input_length": 186,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "415701": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "cheesecake",
+      "caramel cake"
+    ],
+    "input_length": 200,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1694815390": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "sulfate",
+      "ginger"
+    ],
+    "input_length": 212,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-945818446": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "lab 1",
+      "lab 2"
+    ],
+    "input_length": 210,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "102495722": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "orange",
+      "grapefruit"
+    ],
+    "input_length": 205,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "615752596": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "medicine A",
+      "medicine B"
+    ],
+    "input_length": 259,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "1066287493": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "spit test",
+      "swab"
+    ],
+    "input_length": 163,
+    "fp": 1,
+    "fn": 1,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-1008324134": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Beam 1",
+      "Beam 2",
+      "beam 1"
+    ],
+    "input_length": 253,
+    "fp": 3,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-2066769788": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "turkey dinner",
+      "tuna salad sandwich"
+    ],
+    "input_length": 200,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-879679183": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "experiment 1",
+      "experiment 2"
+    ],
+    "input_length": 237,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "762614338": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "large pill",
+      "small pill"
+    ],
+    "input_length": 179,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1921036549": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "water softener",
+      "chlorine"
+    ],
+    "input_length": 207,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "1238353423": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Process 1",
+      "Process 2"
+    ],
+    "input_length": 192,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1051990960": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "strawberries",
+      "blueberries"
+    ],
+    "input_length": 247,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "201060410": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "beam bridge",
+      "truss bridge"
+    ],
+    "input_length": 251,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "-369455986": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "pill vaccine",
+      "shot"
+    ],
+    "input_length": 178,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "935147725": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "vans",
+      "truck"
+    ],
+    "input_length": 213,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "721056636": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "small bottle",
+      "large bottle"
+    ],
+    "input_length": 217,
+    "fp": 0,
+    "fn": 0,
+    "matched": 5,
+    "reference_constraints": 5,
+    "objective": 1,
+    "full": 1
+  },
+  "651026322": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "ship",
+      "plane"
+    ],
+    "input_length": 182,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "349208478": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "boat",
+      "canoe"
+    ],
+    "input_length": 229,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1529148342": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "old van",
+      "new van"
+    ],
+    "input_length": 181,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-661636428": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "small team",
+      "large team"
+    ],
+    "input_length": 233,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "1688548725": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "otter",
+      "dolphin"
+    ],
+    "input_length": 178,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1609306796": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "vans",
+      "truck"
+    ],
+    "input_length": 134,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-1815549876": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "containers",
+      "truck"
+    ],
+    "input_length": 168,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-578452959": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "small bus",
+      "large bus"
+    ],
+    "input_length": 151,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-806818884": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "truck",
+      "van"
+    ],
+    "input_length": 189,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-682137487": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "small bouquet",
+      "large bouquet"
+    ],
+    "input_length": 230,
+    "fp": 0,
+    "fn": 0,
+    "matched": 5,
+    "reference_constraints": 5,
+    "objective": 1,
+    "full": 1
+  },
+  "1725654106": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "new company",
+      "old company"
+    ],
+    "input_length": 229,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-1489352929": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "bus",
+      "car"
+    ],
+    "input_length": 186,
+    "fp": 1,
+    "fn": 1,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-1742967011": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "truck",
+      "helicopter"
+    ],
+    "input_length": 159,
+    "fp": 1,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "-2015083686": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "large container",
+      "small container"
+    ],
+    "input_length": 201,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "1678710144": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "bike",
+      "scooter"
+    ],
+    "input_length": 190,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1598952138": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "large plane",
+      "small plane"
+    ],
+    "input_length": 142,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-1533701072": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "small wagon",
+      "large wagon"
+    ],
+    "input_length": 168,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1645157200": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "scooter",
+      "rickshaw"
+    ],
+    "input_length": 133,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "1798416293": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "camel",
+      "horse"
+    ],
+    "input_length": 194,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1133974368": {
+    "parsed": true,
+    "syntax": false,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "small suitcase",
+      "large suitcase"
+    ],
+    "input_length": 217,
+    "fp": 1,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 5,
+    "objective": 1,
+    "full": 0
+  },
+  "686025796": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "regular boat",
+      "speed boat"
+    ],
+    "input_length": 186,
+    "fp": 1,
+    "fn": 1,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "2137478401": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "bus",
+      "car"
+    ],
+    "input_length": 179,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1815576357": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "van",
+      "minibus"
+    ],
+    "input_length": 178,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "-1715698555": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "large bin",
+      "small bin"
+    ],
+    "input_length": 214,
+    "fp": 0,
+    "fn": 1,
+    "matched": 3,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "-125243875": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "seasonal volunteer",
+      "full-time volunteer"
+    ],
+    "input_length": 180,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "532983159": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "small jar",
+      "large jar"
+    ],
+    "input_length": 137,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-180744128": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "tractors",
+      "car"
+    ],
+    "input_length": 155,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-920049049": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "bike",
+      "car"
+    ],
+    "input_length": 135,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-591967366": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "cargo plane",
+      "ultrawide truck"
+    ],
+    "input_length": 186,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-1464324143": {
+    "parsed": false,
+    "syntax": false,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 0,
+    "direction": "maximize",
+    "variables": [],
+    "input_length": 218,
+    "fp": 1,
+    "fn": 5,
+    "matched": 0,
+    "reference_constraints": 5,
+    "objective": 0,
+    "full": 0
+  },
+  "1476803282": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "submarine",
+      "boat"
+    ],
+    "input_length": 177,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1532977517": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "helicopter",
+      "car"
+    ],
+    "input_length": 190,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1074978508": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "hot air balloon",
+      "gondola lift"
+    ],
+    "input_length": 182,
+    "fp": 1,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "-1587539848": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "medium sized cart",
+      "large sized cart"
+    ],
+    "input_length": 218,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "119901001": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "labrador",
+      "golden retriever"
+    ],
+    "input_length": 195,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "2097908663": {
+    "parsed": false,
+    "syntax": false,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [],
+    "input_length": 188,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-352305044": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "ferry trip",
+      "light rail"
+    ],
+    "input_length": 162,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-355727939": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "taxi ride",
+      "company car ride"
+    ],
+    "input_length": 171,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-634192638": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "high pressure tube trailer",
+      "liquefied hydrogen tanker"
+    ],
+    "input_length": 241,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1473799322": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "small crate",
+      "large crate"
+    ],
+    "input_length": 211,
+    "fp": 0,
+    "fn": 0,
+    "matched": 5,
+    "reference_constraints": 5,
+    "objective": 1,
+    "full": 1
+  },
+  "-1981528237": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "truck",
+      "car"
+    ],
+    "input_length": 201,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "777636520": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "helicopter",
+      "bus"
+    ],
+    "input_length": 184,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-1499435338": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "car",
+      "bus"
+    ],
+    "input_length": 149,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "941255519": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "small truck",
+      "large truck"
+    ],
+    "input_length": 230,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "892143253": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "carrier pigeon",
+      "owl"
+    ],
+    "input_length": 181,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "-1807102910": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "large ship",
+      "small ship"
+    ],
+    "input_length": 142,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "1137689014": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "canoe",
+      "small diesel boat"
+    ],
+    "input_length": 167,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-717448510": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "cars",
+      "vans"
+    ],
+    "input_length": 135,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "981967779": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "hamburger",
+      "chicken wrap"
+    ],
+    "input_length": 178,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1797952873": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "hams",
+      "pork ribs"
+    ],
+    "input_length": 197,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "465775172": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "refrigerator",
+      "stove"
+    ],
+    "input_length": 169,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "587452310": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "desk",
+      "drawer"
+    ],
+    "input_length": 158,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1146360292": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "matcha milk tea",
+      "black milk tea"
+    ],
+    "input_length": 212,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "37344130": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "milk",
+      "vegetables"
+    ],
+    "input_length": 152,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1054847148": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "noodles",
+      "protein bar"
+    ],
+    "input_length": 183,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1385190693": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "plush toy",
+      "doll"
+    ],
+    "input_length": 216,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "256126407": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "graph paper",
+      "music paper"
+    ],
+    "input_length": 239,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1973401520": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "health supplement A",
+      "health supplement B"
+    ],
+    "input_length": 203,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "2078904807": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "regular brand",
+      "premium brand"
+    ],
+    "input_length": 203,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-443833341": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "light oil",
+      "non-sticky oil",
+      "heavy oil"
+    ],
+    "input_length": 276,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1289899123": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "laminate planks",
+      "carpets"
+    ],
+    "input_length": 240,
+    "fp": 0,
+    "fn": 0,
+    "matched": 5,
+    "reference_constraints": 5,
+    "objective": 1,
+    "full": 1
+  },
+  "25391666": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "supplement A",
+      "supplement B"
+    ],
+    "input_length": 168,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-708051064": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "regular handbags",
+      "premium handbags"
+    ],
+    "input_length": 172,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1062928915": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "basketball tournament",
+      "horse race"
+    ],
+    "input_length": 225,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "1383248270": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "washing machine",
+      "freezer"
+    ],
+    "input_length": 168,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-114149479": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "crepe cake",
+      "sponge cake"
+    ],
+    "input_length": 218,
+    "fp": 2,
+    "fn": 0,
+    "matched": 0,
+    "reference_constraints": 1,
+    "objective": 0,
+    "full": 0
+  },
+  "-1587622119": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "first mix",
+      "second mix"
+    ],
+    "input_length": 180,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-1412758703": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "regular tacos",
+      "deluxe tacos"
+    ],
+    "input_length": 181,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "25709243": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 6,
+    "parsed_constraints": 5,
+    "direction": "maximize",
+    "variables": [
+      "math workbook",
+      "English workbook"
+    ],
+    "input_length": 200,
+    "fp": 0,
+    "fn": 0,
+    "matched": 5,
+    "reference_constraints": 5,
+    "objective": 1,
+    "full": 1
+  },
+  "-926961422": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "full-weighted",
+      "semi-weighted"
+    ],
+    "input_length": 181,
+    "fp": 1,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "1294399767": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "personal license",
+      "commercial version"
+    ],
+    "input_length": 156,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "2014574459": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "strawberry cookies",
+      "sugar cookies"
+    ],
+    "input_length": 195,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-38479566": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "Pi TV",
+      "Beta Video",
+      "Gamma Live"
+    ],
+    "input_length": 266,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "237749763": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "temperature check",
+      "blood test"
+    ],
+    "input_length": 186,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-568965344": {
+    "parsed": false,
+    "syntax": false,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [],
+    "input_length": 174,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "181608358": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Carts",
+      "Trolleys"
+    ],
+    "input_length": 187,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "412957315": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "topsoil",
+      "subsoil"
+    ],
+    "input_length": 218,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1714978926": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "densely-seated ski lift",
+      "loosely-seated lift"
+    ],
+    "input_length": 235,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-1448607152": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "low-powered models",
+      "high-powered models"
+    ],
+    "input_length": 245,
+    "fp": 2,
+    "fn": 1,
+    "matched": 2,
+    "reference_constraints": 4,
+    "objective": 0,
+    "full": 0
+  },
+  "1461222631": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "calcium pill",
+      "vitamin D pill"
+    ],
+    "input_length": 190,
+    "fp": 0,
+    "fn": 1,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "1687568297": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "Throwing games",
+      "climbing games"
+    ],
+    "input_length": 215,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "450578779": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "circular tables",
+      "rectangular tables"
+    ],
+    "input_length": 226,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "-145322229": {
+    "parsed": false,
+    "syntax": false,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 250,
+    "fp": 1,
+    "fn": 4,
+    "matched": 0,
+    "reference_constraints": 4,
+    "objective": 0,
+    "full": 0
+  },
+  "-1770860412": {
+    "parsed": false,
+    "syntax": false,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 191,
+    "fp": 1,
+    "fn": 3,
+    "matched": 0,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "698081777": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Canines",
+      "Molars"
+    ],
+    "input_length": 198,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1378302908": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "bike",
+      "scooter"
+    ],
+    "input_length": 223,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "653949473": {
+    "parsed": true,
+    "syntax": false,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "R&B",
+      "pop"
+    ],
+    "input_length": 183,
+    "fp": 1,
+    "fn": 1,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "358299194": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "reduce",
+    "variables": [
+      "large pizzas",
+      "medium pizzas"
+    ],
+    "input_length": 265,
+    "fp": 1,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 0,
+    "full": 0
+  },
+  "395600048": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "limousines",
+      "buses"
+    ],
+    "input_length": 150,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-737389251": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "prevention pill",
+      "treatment pill"
+    ],
+    "input_length": 181,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-2138755435": {
+    "parsed": true,
+    "syntax": false,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "cart",
+      "hand"
+    ],
+    "input_length": 248,
+    "fp": 3,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1832323222": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "salmon",
+      "eggs"
+    ],
+    "input_length": 197,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "905906224": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "original meal",
+      "experimental meal"
+    ],
+    "input_length": 177,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1148198628": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "decrease",
+    "variables": [
+      "chop saw",
+      "steel cutter"
+    ],
+    "input_length": 210,
+    "fp": 3,
+    "fn": 0,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "960620706": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "large cruise ship",
+      "small cruise ship"
+    ],
+    "input_length": 196,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1436660235": {
+    "parsed": false,
+    "syntax": false,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 187,
+    "fp": 1,
+    "fn": 3,
+    "matched": 0,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-1704758994": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "small packets",
+      "jug"
+    ],
+    "input_length": 217,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1278831553": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "fruit bowl",
+      "salad"
+    ],
+    "input_length": 233,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "713346505": {
+    "parsed": false,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 168,
+    "fp": 1,
+    "fn": 2,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "1677678357": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "can",
+      "bottle"
+    ],
+    "input_length": 182,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "358766780": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "minimize",
+    "variables": [
+      "freight",
+      "air"
+    ],
+    "input_length": 226,
+    "fp": 1,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 0,
+    "full": 0
+  },
+  "-756853497": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Large mobile production units",
+      "small mobile production units"
+    ],
+    "input_length": 220,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-1833947525": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "small box",
+      "large box"
+    ],
+    "input_length": 185,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "912269019": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "Large bags",
+      "Tiny bags"
+    ],
+    "input_length": 204,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "915960254": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "automatic electric one",
+      "gas-powered one"
+    ],
+    "input_length": 210,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "1695786577": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "train",
+      "tram"
+    ],
+    "input_length": 154,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-258335120": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "palladium-heavy catalyst",
+      "platinum-heavy catalyst"
+    ],
+    "input_length": 241,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1270045886": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "Process J",
+      "Process P"
+    ],
+    "input_length": 171,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "-318455198": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Escalators",
+      "elevators"
+    ],
+    "input_length": 193,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-15543151": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Method A",
+      "method B"
+    ],
+    "input_length": 189,
+    "fp": 2,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "-440570570": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "motorcycle",
+      "sedan"
+    ],
+    "input_length": 224,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-876754599": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Kayaks",
+      "motorboats"
+    ],
+    "input_length": 216,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "1197838065": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "ear test",
+      "blood test"
+    ],
+    "input_length": 160,
+    "fp": 1,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "346332840": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "specialized company",
+      "common company"
+    ],
+    "input_length": 226,
+    "fp": 1,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "-1396068089": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "golf cart",
+      "pull cart"
+    ],
+    "input_length": 147,
+    "fp": 3,
+    "fn": 0,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-1210596886": {
+    "parsed": false,
+    "syntax": false,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 266,
+    "fp": 1,
+    "fn": 4,
+    "matched": 0,
+    "reference_constraints": 4,
+    "objective": 0,
+    "full": 0
+  },
+  "249931530": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "basketballs",
+      "footballs"
+    ],
+    "input_length": 204,
+    "fp": 0,
+    "fn": 0,
+    "matched": 4,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 1
+  },
+  "1384123609": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "in-vivo experiments",
+      "ex-vivo experiments"
+    ],
+    "input_length": 198,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "1738773919": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "Runners",
+      "Canoers"
+    ],
+    "input_length": 185,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-169306566": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "smoothie",
+      "protein bar"
+    ],
+    "input_length": 155,
+    "fp": 1,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "1958482161": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "northern factory",
+      "western factory"
+    ],
+    "input_length": 223,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "1240783644": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 4,
+    "direction": "maximize",
+    "variables": [
+      "medication patches",
+      "anti-biotic cream"
+    ],
+    "input_length": 275,
+    "fp": 1,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "-550351289": {
+    "parsed": true,
+    "syntax": false,
+    "empty": false,
+    "declarations": 5,
+    "parsed_constraints": 0,
+    "direction": "minimize",
+    "variables": [
+      "camel caravan",
+      "desert truck"
+    ],
+    "input_length": 178,
+    "fp": 1,
+    "fn": 2,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-1243268146": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "first-dose vaccine",
+      "second-dose vaccine"
+    ],
+    "input_length": 209,
+    "fp": 0,
+    "fn": 1,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "-2004165813": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "chemical A",
+      "chemical B"
+    ],
+    "input_length": 191,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "249236183": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "maximize",
+    "variables": [
+      "spinach",
+      "soybeans"
+    ],
+    "input_length": 224,
+    "fp": 0,
+    "fn": 1,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 0
+  },
+  "602019445": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "mechanical keyboard",
+      "standard keyboard"
+    ],
+    "input_length": 194,
+    "fp": 0,
+    "fn": 1,
+    "matched": 3,
+    "reference_constraints": 4,
+    "objective": 1,
+    "full": 0
+  },
+  "1108621669": {
+    "parsed": false,
+    "syntax": false,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 0,
+    "direction": "",
+    "variables": [],
+    "input_length": 192,
+    "fp": 1,
+    "fn": 2,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "-685300642": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "matcha ice cream",
+      "orange sorbet"
+    ],
+    "input_length": 224,
+    "fp": 3,
+    "fn": 1,
+    "matched": 1,
+    "reference_constraints": 4,
+    "objective": 0,
+    "full": 0
+  },
+  "-735986381": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "bus",
+      "personal car"
+    ],
+    "input_length": 174,
+    "fp": 2,
+    "fn": 1,
+    "matched": 1,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "-913518185": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "coconut oil",
+      "lavender"
+    ],
+    "input_length": 218,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "772460666": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "salinity test",
+      "pH test"
+    ],
+    "input_length": 188,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  },
+  "-1677324863": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "decrease",
+    "variables": [
+      "Part-time staff",
+      "full-time staff"
+    ],
+    "input_length": 172,
+    "fp": 3,
+    "fn": 0,
+    "matched": 0,
+    "reference_constraints": 2,
+    "objective": 0,
+    "full": 0
+  },
+  "1878130600": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "gas lawn mower",
+      "heavy-duty yard machine"
+    ],
+    "input_length": 240,
+    "fp": 2,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 3,
+    "objective": 0,
+    "full": 0
+  },
+  "2018818116": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 3,
+    "parsed_constraints": 2,
+    "direction": "minimize",
+    "variables": [
+      "wide trail",
+      "narrow trail"
+    ],
+    "input_length": 176,
+    "fp": 0,
+    "fn": 0,
+    "matched": 2,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 1
+  },
+  "2078392466": {
+    "parsed": true,
+    "syntax": false,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "Wine",
+      "kombucha"
+    ],
+    "input_length": 196,
+    "fp": 3,
+    "fn": 1,
+    "matched": 1,
+    "reference_constraints": 4,
+    "objective": 0,
+    "full": 0
+  },
+  "-527722703": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "minimize",
+    "variables": [
+      "hospital van",
+      "type II ambulance"
+    ],
+    "input_length": 187,
+    "fp": 1,
+    "fn": 0,
+    "matched": 1,
+    "reference_constraints": 2,
+    "objective": 1,
+    "full": 0
+  },
+  "-636643683": {
+    "parsed": true,
+    "syntax": true,
+    "empty": false,
+    "declarations": 4,
+    "parsed_constraints": 3,
+    "direction": "maximize",
+    "variables": [
+      "argon gas approach",
+      "halogen gas approach"
+    ],
+    "input_length": 232,
+    "fp": 0,
+    "fn": 0,
+    "matched": 3,
+    "reference_constraints": 3,
+    "objective": 1,
+    "full": 1
+  }
+}

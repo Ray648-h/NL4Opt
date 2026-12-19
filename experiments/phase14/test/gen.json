@@ -1,0 +1,19 @@
+{
+  "dataset": "gen",
+  "sha": "6776abe51bc6dd75e7ac46e6dcf537cfdbd280d8f0bbf32ad81aead80f3e4939",
+  "data": "96ac866df400069e743b303d168afa0cd562026ffd4f817d092486422d53f1b8",
+  "tokenizer": "xlm-roberta-large",
+  "special": [
+    0,
+    2,
+    3,
+    1,
+    250001
+  ],
+  "dimension": 1024,
+  "seconds": 12.738019190001069,
+  "problems": 289,
+  "max_subwords": 217,
+  "truncated": 0,
+  "peak_MiB": 2908.8662109375
+}

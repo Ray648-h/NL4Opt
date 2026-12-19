@@ -1,0 +1,19 @@
+{
+  "stage": "A4",
+  "parser": "uiuc",
+  "problems": 289,
+  "parse_rate": 0.9688581314878892,
+  "syntax_rate": 0.9515570934256056,
+  "empty": 0,
+  "generated_declarations": 1121,
+  "max_input": 296,
+  "seconds": 206.29422173800413,
+  "peak_allocated_MiB": 3340.595703125,
+  "peak_reserved_MiB": 8306.0,
+  "accuracy": 0.7937777777777778,
+  "objectives": 210,
+  "constraints": 691,
+  "total_constraints": 836,
+  "full": 165,
+  "missing_by_count": 43
+}
