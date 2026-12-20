@@ -1,0 +1,24 @@
+{
+  "name": "f2gap201600",
+  "instance": "miplib_nl/dataset/f2gap201600",
+  "sets": {
+    "J": {"type": "range", "start": 0, "end": "N2 - 1"},
+    "I": {"type": "range", "start": 0, "end": "N1 - 1"}
+  },
+  "params": {
+    "N2": {"type": "param", "name": "N2"},
+    "N1": {"type": "param", "name": "N1"},
+    "S": {"type": "table", "table": "files_1", "key": ["Product ID"], "value": "cost"},
+    "C": {"type": "table", "table": "files_2", "key": ["Product ID"], "value": {"prefix": "Exposure_"}},
+    "T": {"type": "table", "table": "files_3", "key": ["Exposure ID"], "value": "Threshold"}
+  },
+  "variables": [
+    {"name": "x", "type": "binary", "indices": ["j"], "sets": {"j": "J"}}
+  ],
+  "objective": {"direction": "minimize", "expr": [{"var": "x", "coeff": "S[j]"}]},
+  "constraints": [
+    {"name": "task_coverage", "sense": ">=", "rhs": "T[i]",
+     "forall": [{"vars": ["i"], "set": "I"}],
+     "expr": [{"var": "x", "coeff": "C[j, i]"}]}
+  ]
+}

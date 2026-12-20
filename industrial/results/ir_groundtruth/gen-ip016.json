@@ -1,0 +1,22 @@
+{
+  "name": "gen-ip016",
+  "instance": "miplib_nl/dataset/gen-ip016",
+  "sets": {
+    "I": {"type": "range", "start": 1, "end": {"param": "n"}},
+    "J": {"type": "range", "start": 1, "end": {"param": "m"}}
+  },
+  "params": {
+    "r": {"type": "table", "table": "items", "key": ["id"], "value": "return"},
+    "T": {"type": "table", "table": "constraints", "key": ["id"], "value": "threshold"},
+    "c": {"type": "table", "table": "coefficients", "key": ["item_id", "constraint_id"], "value": "value"}
+  },
+  "variables": [
+    {"name": "x", "type": "integer", "indices": ["i"], "sets": {"i": "I"}, "bounds": [0, null]}
+  ],
+  "objective": {"direction": "maximize", "expr": [{"var": "x", "coeff": "r[i]"}]},
+  "constraints": [
+    {"name": "risk_factor", "sense": "<=", "rhs": "T[j]",
+     "forall": [{"vars": ["j"], "set": "J"}],
+     "expr": [{"var": "x", "coeff": "c[i, j]"}]}
+  ]
+}

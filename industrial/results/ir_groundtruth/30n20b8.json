@@ -1,0 +1,51 @@
+{
+  "name": "30n20b8",
+  "instance": "miplib_nl/dataset/30n20b8",
+  "sets": {
+    "J": {"type": "range", "start": 1, "end": {"param": "n"}},
+    "M": {"type": "values", "values": [1, 2, 3]},
+    "T": {"type": "range", "start": 0, "end": "TL"},
+    "T0": {"type": "range", "start": 0, "end": "TL - 1"},
+    "PredEdges": {"type": "table_pairs", "table": "precedence", "from": "predecessor_id", "to": "successor_id"}
+  },
+  "params": {
+    "TL": {"type": "param", "name": "time_limit"},
+    "C_mech": {"type": "param", "name": "cost_mechaniker"},
+    "C_tech": {"type": "param", "name": "cost_techniker"},
+    "D": {"type": "table", "table": "durations", "key": ["job_id"], "value": {"cols": {"1": "duration_1", "2": "duration_2", "3": "duration_3"}}},
+    "L": {"type": "table", "table": "time_windows", "key": ["job_id", "mode"], "value": "allowed_start_offset_limit"},
+    "Req": {"type": "table", "table": "resources", "key": ["job_id"], "value": "resource_type"}
+  },
+  "variables": [
+    {"name": "x", "type": "binary", "indices": ["j", "m", "s"], "sets": {"j": "J", "m": "M", "s": "T"},
+     "where": ["s + D[j, m] <= TL", "(s % 25) < L[j, m]"]},
+    {"name": "N_mech", "type": "integer", "bounds": [0, null]},
+    {"name": "N_tech", "type": "integer", "bounds": [0, null]}
+  ],
+  "objective": {
+    "direction": "minimize",
+    "expr": [
+      {"var": "N_mech", "coeff": "C_mech"},
+      {"var": "N_tech", "coeff": "C_tech"}
+    ]
+  },
+  "constraints": [
+    {"name": "job_exec", "sense": "=", "rhs": 1, "forall": [{"vars": ["j"], "set": "J"}],
+     "expr": [{"var": "x"}]},
+    {"name": "precedence", "sense": "<=", "rhs": 0, "forall": [{"vars": ["i", "j"], "set": "PredEdges"}],
+     "expr": [
+       {"var": "x", "at": ["i", "m", "s"], "coeff": "s + D[i, m]"},
+       {"var": "x", "at": ["j", "m", "s"], "coeff": "s", "sign": -1}
+     ]},
+    {"name": "cap_mech", "sense": "<=", "rhs": 0, "forall": [{"vars": ["t"], "set": "T0"}],
+     "expr": [
+       {"var": "x", "coeff": "m", "where": "s >= max(0, t - D[j, m] + 1) and s <= t and Req[j] == 'Mechaniker'"},
+       {"var": "N_mech", "sign": -1}
+     ]},
+    {"name": "cap_tech", "sense": "<=", "rhs": 0, "forall": [{"vars": ["t"], "set": "T0"}],
+     "expr": [
+       {"var": "x", "coeff": "m", "where": "s >= max(0, t - D[j, m] + 1) and s <= t and Req[j] == 'Techniker'"},
+       {"var": "N_tech", "sign": -1}
+     ]}
+  ]
+}

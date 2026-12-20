@@ -1,0 +1,81 @@
+{
+  "name": "flugpl",
+  "instance": "miplib_nl/dataset/flugpl",
+  "sets": {
+    "T": {"type": "range", "start": 1, "end": {"param": "num_periods"}},
+    "T2": {"type": "range", "start": 2, "end": {"param": "num_periods"}},
+    "T3": {"type": "range", "start": 3, "end": {"param": "num_periods"}}
+  },
+  "params": {
+    "cS": {"type": "csv_scalar", "table": "parameters", "column": "standard_aircraft_cost"},
+    "cA": {"type": "csv_scalar", "table": "parameters", "column": "rental_aircraft_cost"},
+    "cU": {"type": "csv_scalar", "table": "parameters", "column": "overtime_cost"},
+    "hS": {"type": "csv_scalar", "table": "parameters", "column": "standard_aircraft_hours"},
+    "hA": {"type": "csv_scalar", "table": "parameters", "column": "rental_aircraft_hours"},
+    "A_max": {"type": "csv_scalar", "table": "parameters", "column": "max_rental_aircraft"},
+    "rho": {"type": "csv_scalar", "table": "parameters", "column": "aircraft_retention_rate"},
+    "S_min": {"type": "csv_scalar", "table": "parameters", "column": "min_standard_aircraft_period_2_6"},
+    "S_max": {"type": "csv_scalar", "table": "parameters", "column": "max_standard_aircraft_period_2_6"},
+    "bal": {"type": "table", "table": "periods", "key": ["period"], "value": "aircraft_balance"},
+    "D": {"type": "table", "table": "periods", "key": ["period"], "value": "min_flight_hours"}
+  },
+  "variables": [
+    {"name": "S1", "type": "continuous", "bounds": [0, null]},
+    {"name": "S", "type": "integer", "indices": ["t"], "sets": {"t": "T2"},
+     "bounds": ["S_min", "S_max"]},
+    {"name": "A", "type": "integer", "indices": ["t"], "sets": {"t": "T"},
+     "bounds": [0, "A_max"]},
+    {"name": "U", "type": "continuous", "indices": ["t"], "sets": {"t": "T"},
+     "bounds": [0, null]}
+  ],
+  "objective": {
+    "direction": "minimize",
+    "expr": [
+      {"var": "S1", "coeff": "cS"},
+      {"var": "S", "coeff": "cS"},
+      {"var": "A", "coeff": "cA"},
+      {"var": "U", "coeff": "cU"}
+    ]
+  },
+  "constraints": [
+    {"name": "init_balance", "sense": "=", "rhs": "bal[1]",
+     "expr": [{"var": "S1"}]},
+    {"name": "balance_t2", "sense": "=", "rhs": 0,
+     "expr": [
+       {"var": "S1", "coeff": "rho"},
+       {"var": "A", "at": [1]},
+       {"var": "S", "at": [2], "sign": -1}
+     ]},
+    {"name": "balance_evol", "sense": "=", "rhs": 0,
+     "forall": [{"vars": ["t"], "set": "T3"}],
+     "expr": [
+       {"var": "S", "at": ["t - 1"], "coeff": "rho"},
+       {"var": "A", "at": ["t - 1"]},
+       {"var": "S", "at": ["t"], "sign": -1}
+     ]},
+    {"name": "flight_t1", "sense": ">=", "rhs": "D[1]",
+     "expr": [
+       {"var": "S1", "coeff": "hS"},
+       {"var": "A", "at": [1], "coeff": "hA", "sign": -1},
+       {"var": "U", "at": [1]}
+     ]},
+    {"name": "flight_evol", "sense": ">=", "rhs": "D[t]",
+     "forall": [{"vars": ["t"], "set": "T2"}],
+     "expr": [
+       {"var": "S", "coeff": "hS"},
+       {"var": "A", "coeff": "hA", "sign": -1},
+       {"var": "U"}
+     ]},
+    {"name": "overtime_t1", "sense": "<=", "rhs": 0,
+     "expr": [
+       {"var": "U", "at": [1]},
+       {"var": "S1", "coeff": -20}
+     ]},
+    {"name": "overtime_evol", "sense": "<=", "rhs": 0,
+     "forall": [{"vars": ["t"], "set": "T2"}],
+     "expr": [
+       {"var": "U"},
+       {"var": "S", "coeff": -20}
+     ]}
+  ]
+}

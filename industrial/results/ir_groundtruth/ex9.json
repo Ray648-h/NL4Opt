@@ -1,0 +1,52 @@
+{
+  "name": "ex9",
+  "instance": "miplib_nl/dataset/ex9",
+  "sets": {
+    "P": {"type": "range", "start": 0, "end": "n * n - 1"},
+    "I": {"type": "range", "start": 0, "end": "n - 1"},
+    "J": {"type": "range", "start": 0, "end": "n - 1"},
+    "In1": {"type": "range", "start": 0, "end": "n - 2"},
+    "Jn1": {"type": "range", "start": 0, "end": "n - 2"},
+    "R": {"type": "values", "values": [0, 1, 2, 3]}
+  },
+  "params": {
+    "n": {"type": "param", "name": "n"},
+    "E": {"type": "table", "table": "numbers", "key": ["piece_id"],
+          "value": {"cols": {"0": "top_edge", "1": "right_edge", "2": "bottom_edge", "3": "left_edge"}}}
+  },
+  "variables": [
+    {"name": "b", "type": "binary", "indices": ["p", "i", "j", "r"],
+     "sets": {"p": "P", "i": "I", "j": "J", "r": "R"},
+     "where": [
+       "(E[p, r] == 0) == (i == 0)",
+       "(E[p, (2 + r) % 4] == 0) == (i == n - 1)",
+       "(E[p, (3 + r) % 4] == 0) == (j == 0)",
+       "(E[p, (1 + r) % 4] == 0) == (j == n - 1)"
+     ]}
+  ],
+  "objective": {"direction": "maximize", "expr": [{"var": "b"}]},
+  "constraints": [
+    {"name": "cell", "sense": "=", "rhs": 1,
+     "forall": [{"vars": ["i"], "set": "I"}, {"vars": ["j"], "set": "J"}],
+     "expr": [{"var": "b"}]},
+    {"name": "piece", "sense": "=", "rhs": 1,
+     "forall": [{"vars": ["p"], "set": "P"}],
+     "expr": [{"var": "b"}]},
+    {"name": "h_adj", "sense": "=", "rhs": 0,
+     "forall": [{"vars": ["i"], "set": "I"}, {"vars": ["j"], "set": "Jn1"}],
+     "expr": [
+       {"var": "b", "at": ["p", "i", "j", "r"], "over": {"p": "P", "r": "R"},
+        "coeff": "E[p, (1 + r) % 4]"},
+       {"var": "b", "at": ["q", "i", "j + 1", "s"], "over": {"q": "P", "s": "R"},
+        "coeff": "E[q, (3 + s) % 4]", "sign": -1}
+     ]},
+    {"name": "v_adj", "sense": "=", "rhs": 0,
+     "forall": [{"vars": ["i"], "set": "In1"}, {"vars": ["j"], "set": "J"}],
+     "expr": [
+       {"var": "b", "at": ["p", "i", "j", "r"], "over": {"p": "P", "r": "R"},
+        "coeff": "E[p, (2 + r) % 4]"},
+       {"var": "b", "at": ["q", "i + 1", "j", "s"], "over": {"q": "P", "s": "R"},
+        "coeff": "E[q, s]", "sign": -1}
+     ]}
+  ]
+}

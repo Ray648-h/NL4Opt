@@ -90,9 +90,23 @@ def generate_candidates(model, batch, beam_size):
     return ids, scores
 
 
+def strip_trailing_pads(ids, pad_token_id):
+    """Drop trailing ``<pad>`` tokens left by batch/beam padding.
+
+    ``num_return_sequences=K`` pads every beam in the batch to the longest
+    beam's length, so an early-terminated beam carries ``<pad>`` tokens after
+    its ``<eos>``.  The grammar automaton rejects those pads in its terminal
+    state, so without this the pads would falsely fail ``is_grammar_valid``.
+    """
+    ids = ids.tolist() if hasattr(ids, 'tolist') else list(ids)
+    while ids and ids[-1] == pad_token_id:
+        ids.pop()
+    return ids
+
+
 def model_score(ids, raw_score):
     """Length-normalized log-prob of one candidate (higher = better)."""
-    length = max(1, int(ids.shape[-1]))
+    length = max(1, len(ids))
     return float(raw_score) / length
 
 
@@ -132,10 +146,12 @@ def semantic_score(formulation, order_mapping):
 def rerank(cand_ids, cand_scores, cand_texts, order_mapping, parser, grammar,
            decoder_start, alpha=1.0, gamma=1.0):
     """Hard-filter by grammar+parse, then rank survivors by
-    ``alpha*S_model + gamma*S_semantic``.  Returns ``(best_text, best_ids)``."""
+    ``alpha*S_model + gamma*S_semantic``.  Returns ``(best_text, best_ids)``.
+
+    ``cand_ids`` are already truncated at ``<eos>`` by the caller."""
     scored = []
     for ids, sc, txt in zip(cand_ids, cand_scores, cand_texts):
-        if not is_grammar_valid(grammar, ids.tolist(), decoder_start):
+        if not is_grammar_valid(grammar, ids, decoder_start):
             continue
         form = parse_candidate(txt, order_mapping, parser)
         if form is None or getattr(form, "objective", None) is None \
@@ -153,7 +169,7 @@ def rerank(cand_ids, cand_scores, cand_texts, order_mapping, parser, grammar,
 
 def oracle_best(cand_texts, gold_text, doc_id, order_mapping):
     """Upper bound: pick the candidate with the highest gold declaration score."""
-    best_text, best_ids = cand_texts[0], None
+    best_text = cand_texts[0]
     best_acc = -1.0
     for txt in cand_texts:
         acc = test_utils.collate_score_declarations(
@@ -188,6 +204,7 @@ def main():
 
     model = load_model(config, tokenizer, args.ckpt, use_gpu, args.gpu)
     decoder_start = model.bert.config.decoder_start_token_id or tokenizer.eos_token_id
+    pad_token_id = tokenizer.pad_token_id
     grammar = GrammarStateMachine(tokenizer)
     parser = parsers.ModelOutputXMLParser(print_errors=False)
 
@@ -215,30 +232,31 @@ def main():
 
         # Greedy baseline (beam = 1).
         g_ids, _ = generate_candidates(model, batch, 1)
-        pred_ids['greedy'].extend(g_ids.tolist())
+        g_clean = [strip_trailing_pads(x, pad_token_id) for x in g_ids]
+        pred_ids['greedy'].extend(g_clean)
         pred_texts['greedy'].extend(tokenizer.decode(x, skip_special_tokens=True)
-                                    for x in g_ids)
+                                    for x in g_clean)
 
         # K-beam candidates used by beam / rerank / oracle.
         c_ids, c_scores = generate_candidates(model, batch, K)
         B = batch.input_ids.size(0)
         for i in range(B):
             om = batch.order_mapping[i] if i < len(batch.order_mapping) else None
-            ids_i = c_ids[i * K:(i + 1) * K]
+            ids_i = [strip_trailing_pads(c_ids[i * K + k], pad_token_id) for k in range(K)]
             sc_i = c_scores[i * K:(i + 1) * K]
             txt_i = [tokenizer.decode(x, skip_special_tokens=True) for x in ids_i]
 
             pred_texts[f'beam{K}'].append(txt_i[0])
-            pred_ids[f'beam{K}'].append(ids_i[0].tolist())
+            pred_ids[f'beam{K}'].append(ids_i[0])
 
             rt, ri = rerank(ids_i, sc_i, txt_i, om, parser, grammar, decoder_start,
                             args.alpha, args.gamma)
             pred_texts[f'rerank{K}'].append(rt)
-            pred_ids[f'rerank{K}'].append(ri.tolist() if ri is not None else ids_i[0].tolist())
+            pred_ids[f'rerank{K}'].append(ri)
 
             ot = oracle_best(txt_i, gold_texts[-B + i], doc_ids[-B + i], om)
             pred_texts[f'oracle{K}'].append(ot)
-            pred_ids[f'oracle{K}'].append(ids_i[0].tolist())  # ids unused for oracle metric
+            pred_ids[f'oracle{K}'].append(ids_i[0])  # ids unused for oracle metric
 
     # Metrics.
     out = {}

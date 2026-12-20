@@ -1,0 +1,3 @@
+30n20b8: n_vars=9831 n_con=514 compile=44.1s solve=440.7s status=optimal obj=302.0 optimal=302 ✓
+gen-ip016: n_vars=28 n_con=24 compile=0.0s solve=900.1s status=limit (iteration/time) obj=9455.570232408 optimal=9476.155197 ✗
+ex9: n_vars=10404 n_con=306 compile=1.0s solve=900.0s status=limit (iteration/time) obj=nan optimal=81 ✗

@@ -1,0 +1,24 @@
+{
+  "name": "ej",
+  "instance": "miplib_nl/dataset/ej",
+  "sets": {},
+  "params": {
+    "val_a": {"type": "param", "name": "val_a"},
+    "val_b": {"type": "param", "name": "val_b"},
+    "val_c": {"type": "param", "name": "val_c"}
+  },
+  "variables": [
+    {"name": "x", "type": "integer", "bounds": [1, null]},
+    {"name": "y", "type": "integer", "bounds": [0, null]},
+    {"name": "z", "type": "integer", "bounds": [0, null]}
+  ],
+  "objective": {"direction": "minimize", "expr": [{"var": "x"}]},
+  "constraints": [
+    {"name": "value_eq", "sense": "=", "rhs": 0,
+     "expr": [
+       {"var": "x", "coeff": "val_a"},
+       {"var": "y", "coeff": "val_b", "sign": -1},
+       {"var": "z", "coeff": "val_c", "sign": -1}
+     ]}
+  ]
+}
