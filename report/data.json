@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "description": "NL4Opt report figure data. Figures fig2/fig3/fig6/fig7/fig8 are drawn (make_figures.py). fig4 (span_seed2022 training) and fig5 (loss logs) are DEFERRED until remote training finishes.",
+    "generated": "2026-12-20"
+  },
+  "fig2_three_approaches": {
+    "metric": "per-declaration accuracy, shared dev set (99 problems)",
+    "values": {
+      "Baseline": 0.4598,
+      "Team Long": 0.8676,
+      "UIUC-NLP": 0.8641
+    },
+    "note": "Do NOT add 0.60 (official hidden test set; different set, not comparable)."
+  },
+  "fig3_decoding_strategy": {
+    "metric": "Accuracy / Parse Rate / Grammar Validity (UIUC-NLP, 99 problems)",
+    "source": "uiuc-nlp/improvements/results_pred_greedy.json, results_pred_beam4.json, results_pred_constrained-beam4.json",
+    "values": {
+      "Greedy": {"accuracy": 0.8641, "parse_rate": 1.0, "grammar_validity": 0.4747},
+      "Beam4": {"accuracy": 0.8641, "parse_rate": 1.0, "grammar_validity": 0.4747},
+      "Constrained-Beam4": {"accuracy": 0.8692, "parse_rate": 1.0, "grammar_validity": 0.5051}
+    },
+    "note": "grammar_validity 0.8788/0.8889 quoted in the report outline are NOT in any results file (likely a paper-original metric); real reproduction values are 0.4747/0.4747/0.5051."
+  },
+  "fig4_multiseed": {
+    "status": "PARTIAL - span_seed2022 still training on remote (202.112.195.66:2460)",
+    "metric": "standalone dev accuracy per seed (span alone / attack alone; NOT the span+attack mix)",
+    "attack": {"42": 0.5919, "1234": 0.6703, "2022": 0.8676},
+    "span": {"42": 0.6724, "1234": 0.6839, "2022": "pending (training)"},
+    "best_epoch": {
+      "span42": 119, "span1234": 113, "span2022": null,
+      "attack42": 26, "attack1234": 111, "attack2022": 142
+    },
+    "mix_eval": "not yet run (needs all 6 models done)"
+  },
+  "fig5_loss": {
+    "status": "DEFERRED",
+    "baseline": {
+      "local_log": "train_full.log (repo root; 100 'training loss' lines, partial/interrupted run, no epoch markers)",
+      "best_epoch": 25,
+      "best_accuracy": 0.4454
+    },
+    "teamlong_logs_remote": [
+      "/data/private/s202411681625/nl4opt-teamlong/multiseed/logs/span_seed42.log",
+      "/data/private/s202411681625/nl4opt-teamlong/multiseed/logs/span_seed1234.log",
+      "/data/private/s202411681625/nl4opt-teamlong/multiseed/logs/span_seed2022.log",
+      "/data/private/s202411681625/nl4opt-teamlong/multiseed/logs/attack_seed42.log",
+      "/data/private/s202411681625/nl4opt-teamlong/multiseed/logs/attack_seed1234.log",
+      "/data/private/s202411681625/nl4opt-teamlong/multiseed/logs/attack_seed2022.log"
+    ],
+    "note": "loss printed per accumulate-step, no epoch markers in logs; need steps-per-epoch to map step -> epoch."
+  },
+  "fig6_coverage": {
+    "total_instances": 223,
+    "nl4opt_declaration_expressible": 0,
+    "extended_ir_expressible": 143,
+    "structural_blockers": {
+      "indexed_sets": 175,
+      "summations": 167,
+      "binary_variables": 159,
+      "equality_constraints": 145,
+      "integer_variables": 67
+    },
+    "data_side": {
+      "no_model_md": 43,
+      "no_detected_decision_variables": 36,
+      "model_md_is_reference_stub": 1
+    },
+    "note": "categories overlap (one instance can hit several blockers); NOT a pie chart."
+  },
+  "fig7_v2_comparison": {
+    "metric": "Accuracy / Grammar Validity / Var Type Accuracy",
+    "strategies": ["Greedy", "Beam2", "Constrained-Beam2"],
+    "models": ["Baseline", "V2"],
+    "values": {
+      "Greedy": {
+        "Baseline": {"accuracy": 0.3333, "grammar_validity": 0.6667, "var_type_accuracy": 0.0},
+        "V2": {"accuracy": 1.0, "grammar_validity": 0.5455, "var_type_accuracy": 0.0}
+      },
+      "Beam2": {
+        "Baseline": {"accuracy": 0.3333, "grammar_validity": 0.6667, "var_type_accuracy": 0.0},
+        "V2": {"accuracy": 1.0, "grammar_validity": 0.5455, "var_type_accuracy": 0.0}
+      },
+      "Constrained-Beam2": {
+        "Baseline": {"accuracy": 0.1667, "grammar_validity": 1.0, "var_type_accuracy": 0.0},
+        "V2": {"accuracy": 0.8333, "grammar_validity": 1.0, "var_type_accuracy": 0.6}
+      }
+    },
+    "key_negative_result": "V2 accuracy=1.0 but var_type_accuracy=0 -> the new <VAR_TYPE> token was NOT actually learned."
+  },
+  "fig8_integer_impact": {
+    "genip016": {"milp_optimal": 24, "lp_relaxation": 24.1, "has_integrality_gap": true},
+    "fast0507": {"milp_optimal": 2, "lp_relaxation": 2, "has_integrality_gap": false}
+  }
+}
