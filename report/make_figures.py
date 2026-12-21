@@ -117,6 +117,34 @@ def fig3_mechanism(out):
     plt.close(fig)
 
 
+def fig4(out):
+    d = DATA["fig4_multiseed"]
+    seeds = ["42", "1234", "2022"]
+    fig, axes = plt.subplots(1, 2, figsize=(9, 4.2), sharey=True)
+    for ax, model in zip(axes, ["attack", "span"]):
+        vals = [d[model][s] for s in seeds]
+        xs = [0, 1, 2]
+        ax.scatter(xs, vals, s=80, color=BLUE, zorder=3)
+        mean = sum(vals) / len(vals)
+        ax.axhline(mean, color=RED, ls="--", lw=1.5, label=f"均值 {mean:.4f}")
+        for x, v in zip(xs, vals):
+            ax.annotate(f"{v:.4f}", (x, v), textcoords="offset points",
+                        xytext=(0, 8), ha="center", fontsize=9)
+        ax.set_xticks(xs)
+        ax.set_xticklabels([f"seed {s}" for s in seeds])
+        ax.set_xlabel("随机种子")
+        ax.set_title("Attack 方案" if model == "attack" else "Span 方案")
+        ax.set_ylim(0, 1.05)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(axis="y", ls="--", alpha=0.3)
+        ax.legend(frameon=False)
+    axes[0].set_ylabel("Dev Accuracy")
+    fig.suptitle("Multi-seed 实验结果（3 个随机种子）", y=1.02)
+    fig.tight_layout()
+    fig.savefig(out, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+
+
 def fig6(out):
     blockers = DATA["fig6_coverage"]["structural_blockers"]
     names = list(blockers)
@@ -207,6 +235,7 @@ def main():
         ("fig2_three_approaches.png", fig2),
         ("fig3_decoding_strategy.png", fig3_decoding),
         ("fig3_grammar_mechanism.png", fig3_mechanism),
+        ("fig4_multiseed.png", fig4),
         ("fig6_coverage.png", fig6),
         ("fig7_v2_comparison.png", fig7),
         ("fig8_integer_impact.png", fig8),

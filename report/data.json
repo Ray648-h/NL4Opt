@@ -23,16 +23,16 @@
     "note": "grammar_validity 0.8788/0.8889 quoted in the report outline are NOT in any results file (likely a paper-original metric); real reproduction values are 0.4747/0.4747/0.5051."
   },
   "fig4_multiseed": {
-    "status": "PARTIAL - span_seed2022 still training on remote (202.112.195.66:2460)",
+    "status": "COMPLETE (span_seed2022 stopped early at epoch 146 by user request)",
     "metric": "standalone dev accuracy per seed (span alone / attack alone; NOT the span+attack mix)",
     "attack": {"42": 0.5919, "1234": 0.6703, "2022": 0.8676},
-    "span": {"42": 0.6724, "1234": 0.6839, "2022": "pending (training)"},
+    "span": {"42": 0.6724, "1234": 0.6839, "2022": 0.6724},
     "best_epoch": {
-      "span42": 119, "span1234": 113, "span2022": null,
+      "span42": 119, "span1234": 113, "span2022": 146,
       "attack42": 26, "attack1234": 111, "attack2022": 142
     },
-    "mix_eval": "not yet run (needs all 6 models done)"
-  },
+    "mix_eval": {"42": 0.8568, "1234": 0.8514, "2022": 0.8919, "mean": 0.8667,
+                 "note": "test_mix.py on dev (span objectives + attack constraints, beam2). Higher than the earlier 0.6649 baseline (that used span seed 0 + attack seed 42, possibly pre-bugfix recipe)."}  },
   "fig5_loss": {
     "status": "DEFERRED",
     "baseline": {
