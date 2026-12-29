@@ -1,0 +1,38 @@
+{
+  "name": "seed2026",
+  "input": "f2a49c45649e17a85cf2007f2389123c6c3a9c1768ff58c06cab801c0a2130f9",
+  "model": "37ee9411f52eb1747742f47348de372baa24cb08d4e13c0c3311f75d7f0c4b3c",
+  "tokenizer": {
+    "uiuc-nlp/tokenizer/README.md": "73c04cb1f68dee55ad74bc72131543c863dd1bb308b9bb566544accff26dcb33",
+    "uiuc-nlp/tokenizer/merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "uiuc-nlp/tokenizer/tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "uiuc-nlp/tokenizer/tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+    "uiuc-nlp/tokenizer/vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+  },
+  "code": {
+    "uiuc11/uiuc_eval.py": "bf88b2cd996fe856c1fc7f5598cdedd5b6d33bb9a520f7b950298ec46e5c2c22",
+    "uiuc11/uiuc_token.py": "775a6ceb911456c29617719b54880631eca899123a0853cdaf63b3904d3a68d7",
+    "bart-config.json": "1ef73a85a141b1c46315c3c0f72c4dc678842c5d198f939510e6543ac847b17b",
+    "improvements/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "improvements/constrained_decode.py": "7f33b9165038882b6b3cbece56f000601c3f7ec508975645b749cd88f98d3283",
+    "improvements/evaluate_decode.py": "07d2a0d9c60318e81279f8138ba105252cee65a41dbac7ec8612ddb36b853cc9",
+    "improvements/grammar_state.py": "1bf3787c831748bfa5fa54c4054ce2eb053dbcf4805cebcded774d354db76291",
+    "infer.py": "6af726a7843483923689665add0470c12a639c69f4ca02b2c0fa70ff45d9700f",
+    "official/parsers.py": "6a53c20f0daa422474ae0056e3af800fb57df713c1c84dba68c527f0843e755d",
+    "official/scoring.py": "1c172914975c40f0add570ffdf9da4c80fd534dda99dec18fede5e50a75d4912",
+    "uiuc-nlp/config.py": "50673d15a501c5e25539d103e48bcd705ad21c993851ff2ba7ef3d9e396c1751",
+    "uiuc-nlp/constants.py": "a9ad6e2c11f150f01be44903a3c2e4e7a523b4e60df0e4d8fe1652bc3b74b0a7",
+    "uiuc-nlp/data.py": "4b5348cde155583f967174d5a49920f583a2306fed8ea0843c88d9c5b8af209e",
+    "uiuc-nlp/data_per_declaration.py": "0a95237b2aa6e3df98b34085d12cd39a941608a698b85310a86141d006d23ffc",
+    "uiuc-nlp/generation_bart.py": "0587d09cf451149a1ab11e8961b9211f0a78a879f06c1046e8bbc95748130835",
+    "uiuc-nlp/model.py": "616df318223de01f6f7cb4449309e8e36058fb3c041088bee39b281f3a9f59ad",
+    "uiuc-nlp/parsers.py": "ca8eafc55f500b04d59804017cab78403e0a3e2b5ad08e4ea4f11bdb911e2314",
+    "uiuc-nlp/read_results.py": "dda070c43ac8869f99c8fa5c841ae897bcdb82e880f8a1b695e1f8fe86f2005b",
+    "uiuc-nlp/scoring.py": "1c172914975c40f0add570ffdf9da4c80fd534dda99dec18fede5e50a75d4912",
+    "uiuc-nlp/test.py": "8ce8923f943e38987658380294ce6e48c3588de2a35f9ef60133fa8496653bc9",
+    "uiuc-nlp/test_utils.py": "8119758a682ec2eeba48f96eceee90f31c4f36bc3473cd4aa88c2024358861b9",
+    "uiuc-nlp/train.py": "6afee9565e2327f15f910e805188e3791bb33426b979fa373938175f74ab59cd",
+    "uiuc-nlp/utils.py": "f1e29464de95020dc61161c95613486c8a56d0e2df4747c44cd26237611520c8"
+  },
+  "job": "seed2026"
+}

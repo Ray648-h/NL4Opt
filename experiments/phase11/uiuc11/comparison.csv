@@ -1,0 +1,7 @@
+id,model,entities,source,accuracy,objectives,constraints,full,parse_rate,empty,declarations,seconds,peak_MiB
+A1,Baseline,Gold,Phase10,0.42820512820512824,48,120,1,N/A,0,N/A,N/A,N/A
+A2,Baseline,Predicted,Phase10,0.4,48,109,1,N/A,0,N/A,N/A,N/A
+A3,UIUC,Gold,Phase10-compatible,0.8666666666666667,81,258,61,1.0,0,390,34.66,2482.89
+A3,UIUC,Gold,UIUC-native,0.8641025641025641,81,257,61,1.0,0,390,34.66,2482.89
+A4,UIUC,Predicted,Phase10-compatible,0.7615384615384615,70,229,40,0.9797979797979798,0,383,34.18,2489.98
+A4,UIUC,Predicted,UIUC-native,0.7564102564102564,69,228,40,0.9797979797979798,0,383,34.18,2489.98

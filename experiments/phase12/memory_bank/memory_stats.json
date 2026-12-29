@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "sha": "6776abe51bc6dd75e7ac46e6dcf537cfdbd280d8f0bbf32ad81aead80f3e4939",
+  "train_documents": 713,
+  "excluded": [],
+  "shape": [
+    93072,
+    1024
+  ],
+  "M1": {
+    "B-LIMIT": 1805,
+    "I-LIMIT": 257,
+    "B-CONST_DIR": 1623,
+    "I-CONST_DIR": 1095,
+    "B-VAR": 4604,
+    "I-VAR": 7516,
+    "B-PARAM": 3635,
+    "I-PARAM": 465,
+    "B-OBJ_NAME": 2108,
+    "I-OBJ_NAME": 401,
+    "B-OBJ_DIR": 714,
+    "I-OBJ_DIR": 654,
+    "O": 68195
+  },
+  "M2": {
+    "B-LIMIT": 1805,
+    "I-LIMIT": 257,
+    "B-CONST_DIR": 1623,
+    "I-CONST_DIR": 1095,
+    "B-VAR": 3000,
+    "I-VAR": 3000,
+    "B-PARAM": 2261,
+    "I-PARAM": 465,
+    "B-OBJ_NAME": 2108,
+    "I-OBJ_NAME": 401,
+    "B-OBJ_DIR": 714,
+    "I-OBJ_DIR": 654,
+    "O": 7964
+  },
+  "M2_total": 25347,
+  "seconds": 3.498350381007185,
+  "bytes": 381222912,
+  "cpu_peak_KiB": 1913628
+}

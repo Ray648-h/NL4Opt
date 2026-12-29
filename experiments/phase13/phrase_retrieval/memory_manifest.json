@@ -1,0 +1,1 @@
+{"sha": "6776abe51bc6dd75e7ac46e6dcf537cfdbd280d8f0bbf32ad81aead80f3e4939", "train": 713, "shape": [25159, 5, 1024], "counts": {"2": 4604, "3": 3635, "1": 1623, "4": 2108, "0": 1805, "5": 714}, "source": "train.pt", "window": 3}

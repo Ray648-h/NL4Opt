@@ -1,0 +1,693 @@
+{
+  "commit": "2da37532ac4b9ab8162e6002790fd2db67746272",
+  "training_commit": "unknown",
+  "training_runtime": "unknown",
+  "keys": [
+    "model",
+    "config"
+  ],
+  "vocabs": "absent",
+  "config": {
+    "coref": false,
+    "bert_model_name": "facebook/bart-large",
+    "bert_cache_dir": ".cache/bert",
+    "per_declaration": false,
+    "max_position_embeddings": 512,
+    "train_file": "data/train.jsonl",
+    "dev_file": "data/dev.jsonl",
+    "log_path": "log/default",
+    "output_path": "output/default",
+    "accumulate_step": 16,
+    "batch_size": 2,
+    "eval_batch_size": 4,
+    "eval_period": 1,
+    "max_epoch": 400,
+    "max_length": 512,
+    "learning_rate": 5e-05,
+    "weight_decay": 1e-05,
+    "warmup_epoch": 5,
+    "grad_clipping": 1.0,
+    "SOT_weights": 5,
+    "use_gpu": true,
+    "gpu_device": 0,
+    "use_copy": true,
+    "k": 10,
+    "enrich_ner": true,
+    "seed": 42
+  },
+  "train_log_config_equal": true,
+  "remote_config_subset": true,
+  "embedding": [
+    50294,
+    1024
+  ],
+  "fast": {
+    "version": "5.20.2",
+    "backend": "RobertaTokenizer",
+    "fast": true,
+    "roles": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "sep_token": "</s>",
+      "pad_token": "<pad>",
+      "cls_token": "<s>",
+      "mask_token": "<mask>"
+    },
+    "returned": 30,
+    "initial": 50265,
+    "final": 50294,
+    "existing": {
+      "ONE": 16646
+    },
+    "duplicates": [],
+    "ordered": [
+      {
+        "token": "<DECLARATION>",
+        "before": null,
+        "after": 50265
+      },
+      {
+        "token": "</DECLARATION>",
+        "before": null,
+        "after": 50266
+      },
+      {
+        "token": "<VAR>",
+        "before": null,
+        "after": 50267
+      },
+      {
+        "token": "</VAR>",
+        "before": null,
+        "after": 50268
+      },
+      {
+        "token": "<PARAM>",
+        "before": null,
+        "after": 50269
+      },
+      {
+        "token": "</PARAM>",
+        "before": null,
+        "after": 50270
+      },
+      {
+        "token": "<LIMIT>",
+        "before": null,
+        "after": 50271
+      },
+      {
+        "token": "</LIMIT>",
+        "before": null,
+        "after": 50272
+      },
+      {
+        "token": "<OBJ_DIR>",
+        "before": null,
+        "after": 50273
+      },
+      {
+        "token": "</OBJ_DIR>",
+        "before": null,
+        "after": 50274
+      },
+      {
+        "token": "<OBJ_NAME>",
+        "before": null,
+        "after": 50275
+      },
+      {
+        "token": "</OBJ_NAME>",
+        "before": null,
+        "after": 50276
+      },
+      {
+        "token": "<CONST_DIR>",
+        "before": null,
+        "after": 50277
+      },
+      {
+        "token": "</CONST_DIR>",
+        "before": null,
+        "after": 50278
+      },
+      {
+        "token": "<CONST_TYPE>",
+        "before": null,
+        "after": 50279
+      },
+      {
+        "token": "</CONST_TYPE>",
+        "before": null,
+        "after": 50280
+      },
+      {
+        "token": "<OPERATOR>",
+        "before": null,
+        "after": 50281
+      },
+      {
+        "token": "</OPERATOR>",
+        "before": null,
+        "after": 50282
+      },
+      {
+        "token": "[is]",
+        "before": null,
+        "after": 50283
+      },
+      {
+        "token": "[times]",
+        "before": null,
+        "after": 50284
+      },
+      {
+        "token": "[plus]",
+        "before": null,
+        "after": 50285
+      },
+      {
+        "token": "[for]",
+        "before": null,
+        "after": 50286
+      },
+      {
+        "token": "[UPPER_BOUND]",
+        "before": null,
+        "after": 50287
+      },
+      {
+        "token": "[LOWER_BOUND]",
+        "before": null,
+        "after": 50288
+      },
+      {
+        "token": "[SUM_CONSTRAINT]",
+        "before": null,
+        "after": 50289
+      },
+      {
+        "token": "[LINEAR_CONSTRAINT]",
+        "before": null,
+        "after": 50290
+      },
+      {
+        "token": "[RATIO_CONSTRAINT]",
+        "before": null,
+        "after": 50291
+      },
+      {
+        "token": "[XBY_CONSTRAINT]",
+        "before": null,
+        "after": 50292
+      },
+      {
+        "token": "[XY_CONSTRAINT]",
+        "before": null,
+        "after": 50293
+      },
+      {
+        "token": "ONE",
+        "before": 16646,
+        "after": 16646
+      }
+    ],
+    "probes": {
+      "ONE": [
+        0,
+        16646,
+        2
+      ],
+      " ONE": [
+        0,
+        1437,
+        16646,
+        2
+      ],
+      "MONEY": [
+        0,
+        448,
+        16646,
+        975,
+        2
+      ],
+      "<VAR> one </VAR>": [
+        0,
+        50267,
+        65,
+        1437,
+        50268,
+        2
+      ],
+      "<DECLARATION>[times]ONE</DECLARATION>": [
+        0,
+        50265,
+        50284,
+        16646,
+        50266,
+        2
+      ]
+    },
+    "files": {
+      "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+      "README.md": "73c04cb1f68dee55ad74bc72131543c863dd1bb308b9bb566544accff26dcb33",
+      "vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab",
+      "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e"
+    }
+  },
+  "slow": {
+    "version": "4.46.3",
+    "backend": "BartTokenizer",
+    "fast": false,
+    "roles": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "sep_token": "</s>",
+      "pad_token": "<pad>",
+      "cls_token": "<s>",
+      "mask_token": "<mask>"
+    },
+    "returned": 29,
+    "initial": 50265,
+    "final": 50294,
+    "existing": {
+      "ONE": 16646
+    },
+    "duplicates": [],
+    "ordered": [
+      {
+        "token": "<DECLARATION>",
+        "before": null,
+        "after": 50265
+      },
+      {
+        "token": "</DECLARATION>",
+        "before": null,
+        "after": 50266
+      },
+      {
+        "token": "<VAR>",
+        "before": null,
+        "after": 50267
+      },
+      {
+        "token": "</VAR>",
+        "before": null,
+        "after": 50268
+      },
+      {
+        "token": "<PARAM>",
+        "before": null,
+        "after": 50269
+      },
+      {
+        "token": "</PARAM>",
+        "before": null,
+        "after": 50270
+      },
+      {
+        "token": "<LIMIT>",
+        "before": null,
+        "after": 50271
+      },
+      {
+        "token": "</LIMIT>",
+        "before": null,
+        "after": 50272
+      },
+      {
+        "token": "<OBJ_DIR>",
+        "before": null,
+        "after": 50273
+      },
+      {
+        "token": "</OBJ_DIR>",
+        "before": null,
+        "after": 50274
+      },
+      {
+        "token": "<OBJ_NAME>",
+        "before": null,
+        "after": 50275
+      },
+      {
+        "token": "</OBJ_NAME>",
+        "before": null,
+        "after": 50276
+      },
+      {
+        "token": "<CONST_DIR>",
+        "before": null,
+        "after": 50277
+      },
+      {
+        "token": "</CONST_DIR>",
+        "before": null,
+        "after": 50278
+      },
+      {
+        "token": "<CONST_TYPE>",
+        "before": null,
+        "after": 50279
+      },
+      {
+        "token": "</CONST_TYPE>",
+        "before": null,
+        "after": 50280
+      },
+      {
+        "token": "<OPERATOR>",
+        "before": null,
+        "after": 50281
+      },
+      {
+        "token": "</OPERATOR>",
+        "before": null,
+        "after": 50282
+      },
+      {
+        "token": "[is]",
+        "before": null,
+        "after": 50283
+      },
+      {
+        "token": "[times]",
+        "before": null,
+        "after": 50284
+      },
+      {
+        "token": "[plus]",
+        "before": null,
+        "after": 50285
+      },
+      {
+        "token": "[for]",
+        "before": null,
+        "after": 50286
+      },
+      {
+        "token": "[UPPER_BOUND]",
+        "before": null,
+        "after": 50287
+      },
+      {
+        "token": "[LOWER_BOUND]",
+        "before": null,
+        "after": 50288
+      },
+      {
+        "token": "[SUM_CONSTRAINT]",
+        "before": null,
+        "after": 50289
+      },
+      {
+        "token": "[LINEAR_CONSTRAINT]",
+        "before": null,
+        "after": 50290
+      },
+      {
+        "token": "[RATIO_CONSTRAINT]",
+        "before": null,
+        "after": 50291
+      },
+      {
+        "token": "[XBY_CONSTRAINT]",
+        "before": null,
+        "after": 50292
+      },
+      {
+        "token": "[XY_CONSTRAINT]",
+        "before": null,
+        "after": 50293
+      },
+      {
+        "token": "ONE",
+        "before": 16646,
+        "after": 16646
+      }
+    ],
+    "probes": {
+      "ONE": [
+        0,
+        16646,
+        2
+      ],
+      " ONE": [
+        0,
+        1437,
+        16646,
+        2
+      ],
+      "MONEY": [
+        0,
+        448,
+        16646,
+        975,
+        2
+      ],
+      "<VAR> one </VAR>": [
+        0,
+        50267,
+        65,
+        1437,
+        50268,
+        2
+      ],
+      "<DECLARATION>[times]ONE</DECLARATION>": [
+        0,
+        50265,
+        50284,
+        16646,
+        50266,
+        2
+      ]
+    },
+    "files": {
+      "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+      "README.md": "73c04cb1f68dee55ad74bc72131543c863dd1bb308b9bb566544accff26dcb33",
+      "vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab",
+      "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e"
+    }
+  },
+  "mac": {
+    "version": "5.19.0",
+    "backend": "RobertaTokenizer",
+    "fast": true,
+    "roles": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "sep_token": "</s>",
+      "pad_token": "<pad>",
+      "cls_token": "<s>",
+      "mask_token": "<mask>"
+    },
+    "returned": 30,
+    "initial": 50265,
+    "final": 50294,
+    "existing": {
+      "ONE": 16646
+    },
+    "duplicates": [],
+    "ordered": [
+      {
+        "token": "<DECLARATION>",
+        "before": null,
+        "after": 50265
+      },
+      {
+        "token": "</DECLARATION>",
+        "before": null,
+        "after": 50266
+      },
+      {
+        "token": "<VAR>",
+        "before": null,
+        "after": 50267
+      },
+      {
+        "token": "</VAR>",
+        "before": null,
+        "after": 50268
+      },
+      {
+        "token": "<PARAM>",
+        "before": null,
+        "after": 50269
+      },
+      {
+        "token": "</PARAM>",
+        "before": null,
+        "after": 50270
+      },
+      {
+        "token": "<LIMIT>",
+        "before": null,
+        "after": 50271
+      },
+      {
+        "token": "</LIMIT>",
+        "before": null,
+        "after": 50272
+      },
+      {
+        "token": "<OBJ_DIR>",
+        "before": null,
+        "after": 50273
+      },
+      {
+        "token": "</OBJ_DIR>",
+        "before": null,
+        "after": 50274
+      },
+      {
+        "token": "<OBJ_NAME>",
+        "before": null,
+        "after": 50275
+      },
+      {
+        "token": "</OBJ_NAME>",
+        "before": null,
+        "after": 50276
+      },
+      {
+        "token": "<CONST_DIR>",
+        "before": null,
+        "after": 50277
+      },
+      {
+        "token": "</CONST_DIR>",
+        "before": null,
+        "after": 50278
+      },
+      {
+        "token": "<CONST_TYPE>",
+        "before": null,
+        "after": 50279
+      },
+      {
+        "token": "</CONST_TYPE>",
+        "before": null,
+        "after": 50280
+      },
+      {
+        "token": "<OPERATOR>",
+        "before": null,
+        "after": 50281
+      },
+      {
+        "token": "</OPERATOR>",
+        "before": null,
+        "after": 50282
+      },
+      {
+        "token": "[is]",
+        "before": null,
+        "after": 50283
+      },
+      {
+        "token": "[times]",
+        "before": null,
+        "after": 50284
+      },
+      {
+        "token": "[plus]",
+        "before": null,
+        "after": 50285
+      },
+      {
+        "token": "[for]",
+        "before": null,
+        "after": 50286
+      },
+      {
+        "token": "[UPPER_BOUND]",
+        "before": null,
+        "after": 50287
+      },
+      {
+        "token": "[LOWER_BOUND]",
+        "before": null,
+        "after": 50288
+      },
+      {
+        "token": "[SUM_CONSTRAINT]",
+        "before": null,
+        "after": 50289
+      },
+      {
+        "token": "[LINEAR_CONSTRAINT]",
+        "before": null,
+        "after": 50290
+      },
+      {
+        "token": "[RATIO_CONSTRAINT]",
+        "before": null,
+        "after": 50291
+      },
+      {
+        "token": "[XBY_CONSTRAINT]",
+        "before": null,
+        "after": 50292
+      },
+      {
+        "token": "[XY_CONSTRAINT]",
+        "before": null,
+        "after": 50293
+      },
+      {
+        "token": "ONE",
+        "before": 16646,
+        "after": 16646
+      }
+    ],
+    "probes": {
+      "ONE": [
+        0,
+        16646,
+        2
+      ],
+      " ONE": [
+        0,
+        1437,
+        16646,
+        2
+      ],
+      "MONEY": [
+        0,
+        448,
+        16646,
+        975,
+        2
+      ],
+      "<VAR> one </VAR>": [
+        0,
+        50267,
+        65,
+        1437,
+        50268,
+        2
+      ],
+      "<DECLARATION>[times]ONE</DECLARATION>": [
+        0,
+        50265,
+        50284,
+        16646,
+        50266,
+        2
+      ]
+    },
+    "files": {
+      "tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+      "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+      "README.md": "73c04cb1f68dee55ad74bc72131543c863dd1bb308b9bb566544accff26dcb33",
+      "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+    }
+  },
+  "probes_equal": true
+}

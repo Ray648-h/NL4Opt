@@ -1,0 +1,13 @@
+{
+  "stage": "industrial",
+  "parser": "uiuc",
+  "problems": 24,
+  "parse_rate": 0.16666666666666666,
+  "syntax_rate": 0.6666666666666666,
+  "empty": 8,
+  "generated_declarations": 84,
+  "max_input": 374,
+  "seconds": 81.08215538400691,
+  "peak_allocated_MiB": 4360.03857421875,
+  "peak_reserved_MiB": 20612.0
+}

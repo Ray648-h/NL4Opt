@@ -1,0 +1,25 @@
+{
+  "config": {
+    "seed": 42,
+    "initial_checkpoint": "phase13/deberta/best_by_dev_loss.pt",
+    "model_dir": "phase13/model",
+    "batch": 16,
+    "epochs": 3,
+    "encoder_lr": 2e-06,
+    "classifier_lr": 1e-05,
+    "crf_lr": 1e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "clip": 1.0,
+    "source_sampling_ratio": 0.7,
+    "industrial_sampling_ratio": 0.3,
+    "nl4opt_dev_floor": 0.895
+  },
+  "best_epoch": 1,
+  "total_steps": 192,
+  "total_seconds": 84.62805230298545,
+  "train_independent_problems": 5,
+  "train_versions": 10,
+  "dev_independent_problems": 2,
+  "dev_versions": 4
+}

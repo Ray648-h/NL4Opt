@@ -1,0 +1,15 @@
+{
+  "B-LIMIT": 0,
+  "I-LIMIT": 1,
+  "B-CONST_DIR": 2,
+  "I-CONST_DIR": 3,
+  "B-VAR": 4,
+  "I-VAR": 5,
+  "B-PARAM": 6,
+  "I-PARAM": 7,
+  "B-OBJ_NAME": 8,
+  "I-OBJ_NAME": 9,
+  "B-OBJ_DIR": 10,
+  "I-OBJ_DIR": 11,
+  "O": 12
+}

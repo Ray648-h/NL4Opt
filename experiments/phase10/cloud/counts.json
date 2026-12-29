@@ -1,0 +1,21 @@
+{
+  "extra_OBJ_NAME": 158,
+  "same": 89,
+  "parse_errors": 0,
+  "no_variables": 0,
+  "seconds": 253.56164965801872,
+  "variable_count_diff": 73,
+  "OBJ_DIR": 99,
+  "CONST_DIR": 232,
+  "strict_xml": 123,
+  "miss_OBJ_NAME": 129,
+  "miss_VAR": 34,
+  "extra_VAR": 64,
+  "miss_CONST_DIR": 29,
+  "worse": 10,
+  "miss_PARAM": 5,
+  "extra_PARAM": 14,
+  "extra_CONST_DIR": 7,
+  "miss_LIMIT": 13,
+  "extra_LIMIT": 4
+}

@@ -1,0 +1,1 @@
+{"seed": 42, "train": ["f2gap801600", "f2gap401600", "f2gap40400", "flugpl", "f2gap201600"], "dev": ["fast0507", "gen-ip016"], "test": ["air03", "air04", "air05", "sorrell3", "sorrell4"], "shots": {"0": [], "1": ["f2gap801600"], "3": ["f2gap801600", "f2gap401600", "f2gap40400"], "5": ["f2gap801600", "f2gap401600", "f2gap40400", "flugpl", "f2gap201600"]}}
